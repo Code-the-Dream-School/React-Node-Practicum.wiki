@@ -1,4 +1,4 @@
-At your first week Sprint 1 full-stack meeting you should cover the below project details. Have one group member take notes as you go, write the information in a Slack message and pin it to your group’s channel for later reference. 
+**At your first week Sprint 1 full-stack meeting** you should cover the below project details. Have one group member take notes as you go, write the information in a Slack message and pin it to your group’s channel for later reference. 
 * What will you be building? 
   * What problem does your app solve?
   * What elements will you need? Outline your database’s models and relationships. 
