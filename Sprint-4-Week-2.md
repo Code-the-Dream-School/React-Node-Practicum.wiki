@@ -2,7 +2,7 @@
 
 #### Full-Stack
 * Complete manual API testing with back end and front end
-* Work with your team to plan for your [final project presentation](https://learn.codethedream.org/practicum-final/):
+* Work with your team to plan for your final project presentation.  Presentation Guidelines can be found in the 'General Information' section of this course.  Consider and discuss the following:
   * Who will introduce the purpose and concept of your app?
   * Who will showcase each feature?
 * Fill out the peer evaluation form to give feedback to your teammates
