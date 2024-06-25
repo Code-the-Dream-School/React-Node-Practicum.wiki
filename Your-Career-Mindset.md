@@ -1,0 +1,74 @@
+### Find Your Job Strategy
+
+Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
+
+![venn diagram of finding the right job](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/7e79d175119b998363479fd916793fc43085fc98/hedgehog.png?raw=true)
+
+_What's with the hedgehog in this picture?? In Isaiah Berlin's essay “The Hedgehog and the Fox,” the world is divided into hedgehogs and foxes based upon an ancient Greek parable: “The fox knows many things, but the hedgehog knows one big thing.”  Mimic a hedgehog's nature to drive toward a Hedgehog Concept - one central, focused statement describing you — comprised of what fuels your economic success, what you are passionate about, and what you could be the best in the world at - instead of being a scattered, diffused, and inconsistent fox._
+
+
+Try to figure out the intersection of what you like, what you can be good at, and that the world values. You are most likely to get hired, be valued, and love your work when you find the company(ies) that aligns most closely to those three things.
+
+The obvious problem with this generic advice when you have no experience is: you don’t know what you like or are good at. **So: Talk.**
+
+### Talk
+
+**Talk** to your practicum team and mentors. **Talk** to friends. **Ask** for intros, then **talk** to friends of friends. **Ask** for more intros, then **talk** to friends of friends of friends. **Talk** to people at meetups and coffee chats.
+
+You should also ask yourself (and others) questions to help determine your career path.
+
+* Ask teammates and mentors what they think your strengths are.
+* What types of problems do you like to solve?
+* What non-technical aspects of my current and previous jobs did I value the most?
+* What aspect of practicum did make you feel the most positive? Helping others? Solving a technical problem? Learning something new? Seeing your team grow?
+
+**Listen** to podcasts (here is [a list of awesome dev podcasts](https://docs.google.com/document/d/1mFG8Ar2f2mEKJwFs4u21t8D3fRV_aR3cmadaz_FYiAo/edit?usp=sharing)). **Chat** on Reddit, Slack, and Twitter.
+
+### Why should you network?
+
+You should network not with the sole intention of “Hey, can you put me in as a referral if I buy you a coffee?” 
+
+Rather, ​​you want to find out what people do and think of the industry and their company, and where the coding [career roadmap](https://roadmap.sh/) you could fit. These are called [informational interviews](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/) (sometimes called just coffee chats) 
+
+People like to talk about themselves. Don’t ask for a job or a referral (unless they bring it up). If you are genuinely curious, they’ll bring it up themselves, and it will be their idea.
+
+Attend [meetups](https://www.meetup.com/) and conferences; you might run into someone who can give you a referral or even hiring managers who specifically go to these events to find people like you! Put the fact that you are looking on your site, LinkedIn, and Twitter bio.
+
+### What should be your goal?
+
+Your goal is to have quality > quantity applications but to have REALLY GOOD reasons for each company because you’ve done your homework. 
+
+This way, when you are asked, “Why do you want the job?”, you have a reason. When you need to write a cover letter, the words flow from you instead of being forced. When you meet your interviewer (and future boss) face to face, you won’t need to fake interest (I’ve done it, believe me, we all have).
+
+### How to stay motivated in your job search?
+
+**Use social pressure.**
+Do a weekly standup with a small group. Go around and say what you did that week, what results you’ve had, and what your plans are for the next week. 
+
+**Listen to podcasts.**
+Listening to podcast interviews of how people broke into tech can be very motivational. It helps you realize there are thousands of people going through what you are going through right now.
+
+**Time Splits.**
+You don’t need to spend 100% of your job hunting for jobs. Algorithm practice; Job Opportunity finding; Networking; Structured learning; Build a side project; Teach or mentor (at Code the Dream).
+
+### Recruiters
+
+Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
+
+If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
+
+**Job Scams**
+
+In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
+
+No company will hire you strictly via email. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
+
+And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flag is the non-communication (only via email) and almost immediate giving of an offer after a few interactions. If you are not sure, contact us, we are here to help.
+
+### Mock interviews
+
+You can get over a lot of nerves by just having a few friends put you through some mock interviews. You can even find some videos and other resources to coach you through a mock interview.
+
+Remember that they’re not merely assessing whether you can come up with the right solution. They’re also looking for your communication skills, eagerness to learn, and problem-solving process. 
+
+Some hiring managers are so open that you can even find out the kind of questions they like to ask, based on their own tweets and media appearances. Research them and practice answering them.
