@@ -1,3 +1,5 @@
+## WEEK 9 ACTIVITIES
+
 Preparing for the job search process takes time and cannot be completed in just a few weeks. You obviously can, but this can lead to wasted time, and this can lead to added frustration and imposter syndrome. 
 
 Proper planning is vital in any new endeavor, and this ‘endeavor’ is one of the most important you will experience. Everyone’s path will be a little different, so let’s first focus on goals and evaluating our skills.
