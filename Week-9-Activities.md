@@ -4,7 +4,7 @@ Proper planning is vital in any new endeavor, and this ‘endeavor’ is one of 
 
 **Complete these activities and share your answers with your weekly team meeting.**
 
-#### Activity 1:
+#### Activity 1
 
 Think about your strengths and weaknesses from both a technical and non-technical perspective.
 
@@ -21,7 +21,7 @@ Think about your strengths and weaknesses from both a technical and non-technica
   * How would you explain the feature(s) you worked on in your team that you are most proud of?
   * How confident are you in JavaScript (or other languages) technical questions focusing on explaining callbacks, closures, scope, event loop, etc.?
 
-#### Activity 2:
+#### Activity 2
 
 Before you can start thinking about applying for jobs, think about these first:
 
@@ -34,7 +34,7 @@ Before you can start thinking about applying for jobs, think about these first:
    1. Tech? Diversity? Giving back to the community? 
    1. Find 5-10 companies (not focusing on hiring roles) that best fit the type of company you would like to work at.
 
-#### Activity 3:
+#### Activity 3
 
 Networking is (and will continue to be) critical in this highly competitive job market. The “hidden” job market is a real thing and many companies only hire internal or through referrals. Just like all things, networking takes time, but you have to take those first steps to start.
 
