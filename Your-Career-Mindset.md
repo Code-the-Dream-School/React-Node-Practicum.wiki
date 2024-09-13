@@ -15,10 +15,15 @@ That’s why we’re spending most of this week focusing on self-reflection and 
 Here’s why self-reflection is a game changer:
 
 1. **Ace Interviews**: Imagine going to an interview and being asked, “What are you great at?” When you know your strengths, this question won’t catch you off guard, and you can confidently speak about how you’ll bring value to the role. 
+
 2. **Stand Out in Your Application**: This reflection gives you the edge when writing your resume, cover letter, or LinkedIn profile—you’ll be able to highlight what makes you stand out from the crowd!
+
 3. **Gain Clarity in Your Job Search**: Do you prioritize growth opportunities, work-life balance, or being part of a team with a mission that aligns with your values? When you’re clear about what you want, you can focus your job search on roles and organizations that truly align with your vision, avoiding frustration and burnout. 
+
 4. **Connect with Likeminded People**: Understanding your own wants and needs better can help you connect with employers and colleagues who appreciate your passion and drive.
+
 5. **Stay Motivated**: Job searching can be tough. There are rejections, interviews that don’t pan out, and long periods of waiting. Taking time to reflect on your past achievements and strengths reminds you of how far you’ve already come. It gives you the confidence to push forward, knowing you’re capable and valuable, even when the job market is competitive.
+
 6. **Save Time**: Taking a little time to self-reflect before is like having a GPS for your career: you’ll know exactly where you’re going, how to get there, and what makes you the best person for the job once you arrive. 
 
 So grab a notebook, sit down, and start reflecting—your future self will thank you!
