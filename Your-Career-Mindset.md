@@ -233,15 +233,13 @@ When developing the rest of your bullet points, consider the following informati
 
 * **Order**: Your first bullet should provide the most basic and necessary information (For work experiences, what did you spend most of your time doing and for what purpose? For projects, what were you creating and what languages did you use?)
 
-* **Achievement:** For your subsequent bullets, focus on what you achieved, not what you were assigned. Examples are provided in the pictures below.
-
 * **No personal pronouns**: Avoid pronouns like I, she, he, they, me, etc. 
 
 * **Tense**: Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished.
 
-* **Impact**: Try to add numbers to your bullets when possible. Quantifying your work helps highlight the importance of certain outcomes or tasks. We will discuss this in more detail next week, so don't worry about it as much for now.   
+* **Achievement & Results:** For your subsequent bullets, focus on what you achieved in your results, not what you were assigned. Examples are provided in the pictures below.
 
-* **Skills**: Focus on skills instead of tasks. Using strong action verbs to start each bullet allows you to highlight different skills. If possible, each bullet on your resume should start with a different action verb. 
+* **Quantify**: Try to add numbers to your bullets when possible. Quantifying your work helps highlight the importance of certain outcomes or tasks. We will discuss this in more detail next week, so don't worry about it as much for now.   
 
 Examples are the easiest way to illustrate these ideas, so here are a few below:
 
