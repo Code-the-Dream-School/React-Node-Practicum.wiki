@@ -80,28 +80,43 @@ Make sure you come prepared with questions and have done some research about the
 
 Now that you have a better understanding of your own strengths and interests, it's time to shift our focus from internal to external. What career options are out there? What are the jobs and organizations available? Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
 
-The best way to answer these questions is to job search! At this point in time, **treat job searching casually** - there's no need for you to apply for anything right now. You are job searching for the purpose of just seeing what's out there. Here's how to start:
-* Start a LinkedIn AND Indeed account - these are two of the most popular job boards, and it will increase your exposure to different job postings. _(Optional: You may also use other popular job platforms as well like Glassdoor or industry-specific websites or newsletters that post job openings.)_
-* Search for positions you're interested in using different search terms, such as "frontend developer," "fullstack associate," "React engineer," etc. Experiment with different keywords. Try making the filters more specific or less specific and see what comes up. _(Tip: I personally like to start with a very vague keyword like "Javascript" and then slowly add more filters to narrow the results to <50 jobs before I start to look through them)_
-* Notice what job titles are coming up - are the jobs you're most interested in using the word "developer" instead of "engineer?" Or maybe you've realized that jobs that include "entry-level" or "early career" in the title are the ones you're the best fit for. Pay attention to these patterns!
-* Keep track of what recurring requirements to see what skills, tools, and experiences are in high demand. Do your favorite job postings ask for you to know Python? Are almost all of the jobs asking for you to be an expert with GitHub? If you have the required skills, take note that these words should be emphasized on your resume; if you don't have these skills, start making a plan to learn them (either through YouTube, online courses, or other resources).
-* Track your findings! Use a spreadsheet or app to track your favorite job roles or companies. This will help you identify patterns, make comparisons, and stay organized.
+The best way to answer these questions is to job search! At this point in time, **treat job searching casually** - there's no need for you to apply for anything right now. You are job searching for the purpose of just seeing what's out there. 
 
-Some things to take note of as you research jobs:
+## How do I start researching jobs and employers?
 
-1) **Recruiters**: Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
+**1. Start a LinkedIn AND Indeed account:** These are two of the most popular job boards, and it will increase your exposure to different job postings. _(Optional: You may also use other popular job platforms as well like Glassdoor or industry-specific websites or newsletters that post job openings.)_
+
+**2. Search for roles you're interested in using different search terms.** For example: "frontend developer," "fullstack associate," "React engineer," etc. Experiment with different keywords. Try making the filters more specific or less specific and see what comes up. _(Tip: I personally like to start with a very vague keyword like "Javascript" and then slowly add more filters to narrow the results to <50 jobs before I start to look through them)_
+
+**3. Note what job titles are coming up:** Are the jobs you're most interested in using the word "developer" instead of "engineer?" Or maybe you've realized that jobs that include "entry-level" or "early career" in the title are the ones you're the best fit for. 
+
+**4. Keep track of what recurring requirements come up**: What skills, tools, and experiences are in high demand? Do your favorite job postings ask for you to know Python? Are almost all of the jobs asking for you to be an expert with GitHub? If you have the required skills, take note that these words should be emphasized on your resume; if you don't have these skills, start making a plan to learn them (either through YouTube, online courses, or other resources).
+
+**5. Track your findings:** Use a spreadsheet or app to track your favorite job roles or companies. This will help you identify patterns, make comparisons, and stay organized.
+
+## What else should I be doing as I job search casually? 
+
+You'll likely come across a few things as you research your jobs. Here are some of the most common questions and answers:
+
+### Recruiters
+
+Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
 
 If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
 
-2) **Job Scams:** In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
+### Job Scams
+
+In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
 
 No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
 
 And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flag is the non-communication (only via email or text) and almost immediately giving you an offer after a few interactions. If you are not sure, contact us! We are here to help.
 
-3) **Imposter Syndrome:** There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. So if this happens to you, look back at Step 1, and remember your strengths, your perseverance, and how far you've come! And also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try! 
+### Imposter Syndrome
 
-### How to stay motivated in your job search?
+There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. So if this happens to you, look back at Step 1, and remember your strengths, your perseverance, and how far you've come! And also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try! 
+
+## How do I stay motivated in my job search?
 
 **Use social pressure.**
 Do a weekly standup with a small group. Go around and say what you did that week, what results you’ve had, and what your plans are for the next week. 
