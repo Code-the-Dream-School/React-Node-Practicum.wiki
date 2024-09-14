@@ -1,4 +1,4 @@
-## Find Your Job Strategy
+# Find Your Job Strategy
 
 Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
 
