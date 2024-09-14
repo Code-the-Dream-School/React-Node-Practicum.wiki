@@ -1,36 +1,30 @@
 Most employers will spend only a few seconds looking at your resume or an online profile, so you must make a good first impression. 
 
-## Personal branding
+## Personal Branding
 
-You can think about your own brand as "what other people say about you when you're not in the room." Imagine that for a moment. How would people describe you? 
+You can think about your own brand as "what other people say about you when you're not in the room." 
 
-Would this description differ if it came from close friends versus from a stranger who can access only your social media platforms? 
+Imagine that for a moment. How would people describe you? Would this description differ if it came from close friends versus from a stranger who can access only your social media platforms? 
 
 Often, employers fit into this latter category. Because they don't know you, they rapidly make assumptions about you based on the few resources at their disposal: your resume and public-facing online profiles. 
 
-It's important to start networking as soon as you can. Most don’t realize how powerful a tool it can be because they don’t spend enough time on it. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)”. Many jobs are not even posted on any job board or website. 
+That's why it's important to start cultivating your public profile carefully, especially since this is a huge part of how you begin networking. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)”. Many jobs are not even posted on any job board or website. 
 
-Developing your resume and LinkedIn profile is an ongoing process, so never think of them as “completed”. Many who are looking for new employment only make one set of changes and then never touch them again until the next time they look for employment again. 
+The more aware you are of how your professional brand tells your story and helps you communicate your evolving and growing career experience, the more successful you will be in your ongoing career goals.
 
-This is a mistake. 
-
-The more aware of how your professional brand tells your story and helps you communicate your evolving and growing career experience, the more successful you will be in your ongoing career goals.  Remember, you will always be looking for new employment, no matter how happy you are with your next job.
-
-While we are talking about your professional branding assets, remember that employers can also review your social media profiles during the hiring process. So it's important to ensure that all of your public-facing profiles are employer-friendly. 
+While we are talking about your professional branding assets, remember that employers can also review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process unless you have your privacy settings turned on. Make sure that all of your public-facing profiles are employer-friendly.
 
 ## Applicant Tracking Systems (ATS)
 
-Before you start to write your resume, it's helpful to understand what applicant tracking systems are, how they work, and why they're important. 
+As we start to polish up your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
 
-An _applicant tracking system_, or ATS, is a software application that electronically scans your resume for certain keywords and phrases to see if you're a match for a specific job listing.
+An _Applicant Tracking System_, or ATS, is a software application that electronically scans your resume for certain keywords and phrases to see if you're a match for a specific job listing.
 
 Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
 
 As you develop your resume, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. Your resume should be designed with an ATS in mind, including clearly labeled sections, easy-to-read fonts, reverse chronological order, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications.   
 
-
-
-### LinkedIn
+## LinkedIn
 
 Your LinkedIn profile is essentially an online version of your resume, but better! It's interactive, follows a standardized format, isn't limited to a couple of pages, and allows you to attach work samples. 
 
@@ -119,7 +113,7 @@ Search for and connect with past and current coworkers, past and current student
 
 LinkedIn is far less personal than other social media platforms, and it is intended for networking. So, it's okay to extend and accept invitations to connect with other LinkedIn users, even if they're strangers.
 
-### Interviewing
+## Interviewing
 Interviewing is a key part of the hiring process. It can take more than dozens of applications to get a single interview, so it's important to make a good impression with every opportunity that you get. Luckily, there's a lot that you can do to prepare for your next interview, even before it's scheduled.
 
 Making a good impression at an interview starts with preparing for the interview before it happens. Some things you should do well in advance, and other things you should do on the day of the interview.
