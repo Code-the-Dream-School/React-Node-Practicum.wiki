@@ -1,4 +1,4 @@
-# Find Your Job Strategy
+## Find Your Job Strategy
 
 Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
 
@@ -10,7 +10,7 @@ Try to figure out the intersection of what you like, what you can be good at, an
 
 That’s why we’re spending most of this week focusing on self-reflection and getting into the right career mindset.
 
-# Why Should I Take Time to Self-Reflect Before My Job Search?
+### Why Should I Take Time to Self-Reflect Before My Job Search?
 
 Here’s why self-reflection is a game changer:
 
@@ -28,7 +28,7 @@ Here’s why self-reflection is a game changer:
 
 So grab a notebook, sit down, and start reflecting—your future self will thank you!
 
-## Where to Start? Talk!
+### Where to Start? Talk!
 
 The obvious problem with most "self-reflection" advice is that you often aren't fully aware of what you like or what you are good at. So: **Talk.**
 
@@ -56,13 +56,13 @@ After talking to people you know, **talk (or listen) to people you don’t know!
 
 This isn’t only important for your own self-reflection journey – this is also the beginning of a critical skill known as **networking**.
 
-## Why should you network?
+### Why should you network?
 
 Have you ever heard someone say something like, _“oh, I just got really lucky because my old roommate’s parent’s neighbor happened to work here, so I got an interview through them!_” That’s not luck – that’s networking!
 
 According to research, **85% of vacancies are filled via referrals**. And you don’t have to be an outgoing extrovert in order to network – it’s as easy as asking your friends and family to connect you with someone that they know.
 
-## How do I network?
+### How do I network?
 
 First, ask your friends and family members to connect you with someone working in the field you want to work with. Second, reach out to that person and ask for a casual chat about what they do, what they think of the industry, what their career path looked like, etc. These are called [informational interviews](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/) (sometimes called just coffee chats).
 
