@@ -23,9 +23,9 @@ Work on rewording your bullets so that they follow this general formula:
 
 **Note**: Some resume writers say that _starting_ with the Metric or Result can be even better when you're able to word it that way! For example, "Achieved an 80% reduction in preparation time of standard client materials by creating a performance reporting template" or "Generated 70% more leads via email capture forms by overhauling Resume Worded's website in a redesign of its landing pages..."
 
-Let's break each section down in more detail:
+**Let's break each section down in more detail:**
 
-**Action Verbs: **For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. 
+**Action Verbs:** For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. 
 * Try to avoid using the same verb more than once if possible. 
 * Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
 
