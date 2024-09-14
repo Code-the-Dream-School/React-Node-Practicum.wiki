@@ -87,8 +87,7 @@ For your Skills section, you can plug in the keywords that you may not have incl
 ## Summary
 
 Plugging in those keywords into your Summary is fairly simple as well. 
-
-![](https://cdn-blog.novoresume.com/articles/resume-summary/resume-summary-formula.webp)
+[Resume Summary Formula](https://drive.google.com/file/d/1l-BgkXdiKNFRXYqPenZR7pYWsfP0M9uH/view?usp=sharing)
 
 Example:
 
