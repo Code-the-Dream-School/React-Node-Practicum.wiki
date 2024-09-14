@@ -118,4 +118,65 @@ There's nothing like looking at job postings to make you feel like you know abso
 
 # Step 3: Putting It All Together In A Resume
 
-At this point, you should now have completed research about yourself AND research about what jobs are out there. The last step is about connecting these two things together. Specifically, we'll discuss how to put them together in your resume first.
+At this point, you should now have completed research about yourself AND research about what jobs are out there. The last step is about **connecting these two things together.** Specifically, we'll discuss how to put them together in your resume first.
+
+At this early stage, focus on putting together a resume _draft_. Get all the information on the page first. We'll worry about the details and aesthetics later!
+
+## Resume Style
+
+There are so many wonderful templates out there nowadays, so unless you truly love designing resumes, there is no need for you to make one from scratch. Here are Code the Dream's recommended resumes:
+
+[Modern Resume Template (color)](https://docs.google.com/document/d/1JzARKIqaon9lFqgaVVevA7M2Zj_KnTV40d0ajhbjUa0/copy) – suitable for most tech roles
+
+[Traditional Resume Template (black and white)](https://docs.google.com/document/d/1KtlFHsRF3EgHDL2ssANuqTEZF5Yreuq6HuNYDOqxZqI/copy) – suitable for most tech roles
+
+[Classic Resume Template (black and white)](https://docs.google.com/document/d/1ViMOr_eoevOwvN0XLgUT8otWs27cnYgM7WLRgiVQUDs/copy) – suitable for more traditional fields or workplaces (e.g. law, government, oil and gas, etc.)
+
+You may also choose a Google Doc template with the following steps:
+
+1. Log into your Gmail account.
+2. Click this link: https://docs.google.com/document/u/0/?tgif=c&ftv=1 
+3. Scroll down until you see the “Resume” category for the free templates.
+4. Select one that you like (you can change the color/font style for each of them). **NOTE**: _2-column resumes are less readable by ATS and are more challenging to format and edit. We tend to discourage their usage._
+6. Add your information into the resume.
+
+# Resume Style Guidelines
+
+Although there is lots of room for creativity and personal preference, below are some guidelines that you should always follow for an easy-to-read resume.
+
+### Length
+Many employers spend less than 6 seconds looking at your resume, so you need to keep it short. **1 page is ideal for those new to tech.** If you truly need the space, you can go up to 2 pages — but only if everything on the 2 pages is relevant (e.g. professionals with relevant graduate degrees and/or more than 5+ years of relevant experience may sometimes have 2 pages). 
+
+Also, in almost all cases, you don't need to include any work experience from more than a decade ago or anything from high school.
+
+### Font
+The font style and size you choose matter when developing a resume because they help with both readability and allowing your resume to be scanned by an Applicant Tracking System (ATS). Common fonts are sans serif font, like Arial, Calibri, or Verdana as well as serif font, like Times New Roman, Cambria, or Georgia. These fonts are ATS-friendly and preferred by recruiters. Do not use Comic Sans. Do not use cursive fonts or anything hard to read.
+
+### Color
+You may add a dash of color if you’d like to your resume (as demonstrated by the first resume template in the list above). However, avoid overly bright colors (no neon green or fuschia) and stick with only one color at most on your resume. The color should also only be applied to the headings and/or decorative lines that separate the categories.
+
+On a related note, do NOT add a picture of yourself (or any pictures at all). While some countries encourage this, profile pictures on resumes in the U.S. can often get your resume thrown out due to HR departments’ concern about bias and discrimination. Pictures can also mess with Applicant Tracking Systems (ATS) that recruiters often use.
+
+### Order
+The majority of people read from top to bottom, and from left to right. Therefore, it's important to showcase your most attractive and most relevant information first. Here's an example of how to order your resume:
+1. Contact information
+2. Summary
+3. Skills
+4. Projects (if any)
+5. Experience or education (whichever is going to be most attractive)
+6. Experience or education (whichever you didn't list first)
+
+Typically, your resume’s experience section should be listed reverse chronologically by section (most recent to least recent). In rare cases, you may want to break this rule if something else is more relevant, but this can get tricky – when in doubt, come talk to us!
+
+### Consistency
+One of the most common resume pitfalls is a lack of consistency. Unfortunately, a messy resume is an easy way to lose a job before ever being considered.
+
+So, whatever you choose to do, be consistent and as detail-oriented as possible. For example:
+
+* If one of your resume bullets has a period at the end, they need to all have periods at the end. 
+* If you use 14 pt font for your first section title, all of your section titles should be that size as well.
+* If your top margin is 0.8”, your bottom margin should also be 0.8.”
+* If one of your bullets is aligned slightly differently than the others, take the time to fix it.
+* If one of your dates is written out (e.g. October 2024) and the other one is written as numbers (e.g. 10/2024), you need to pick one and be consistent throughout.
+
+Review your typefaces, font sizes, heading styling and formatting, margin alignments, dates, and bullet point styles. Ensure that all of the styles you apply are consistent throughout your resume. 
