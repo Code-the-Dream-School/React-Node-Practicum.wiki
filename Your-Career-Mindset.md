@@ -1,4 +1,4 @@
-# Find Your Job Strategy
+# Step 1: Understanding Yourself
 
 Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
 
@@ -76,11 +76,30 @@ Thanks for your time, [Your Name]`
 
 Make sure you come prepared with questions and have done some research about the person and their organization! You can learn more about how to conduct a successful informational interview [here](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/).
 
-# What should be your goal?
+# Step 2: Understanding Your Options
 
-Your goal is to have quality > quantity applications but to have REALLY GOOD reasons for each company because you’ve done your homework. 
+Now that you have a better understanding of your own strengths and interests, it's time to shift our focus from internal to external. What career options are out there? What are the jobs and organizations available? Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
 
-This way, when you are asked, “Why do you want the job?”, you have a reason. When you need to write a cover letter, the words flow from you instead of being forced. When you meet your interviewer (and future boss) face to face, you won’t need to fake interest (I’ve done it, believe me, we all have).
+The best way to answer these questions is to job search! At this point in time, **treat job searching casually** - there's no need for you to apply for anything right now. You are job searching for the purpose of just seeing what's out there. Here's how to start:
+* Start a LinkedIn AND Indeed account - these are two of the most popular job boards, and it will increase your exposure to different job postings. _(Optional: You may also use other popular job platforms as well like Glassdoor or industry-specific websites or newsletters that post job openings.)_
+* Search for positions you're interested in using different search terms, such as "frontend developer," "fullstack associate," "React engineer," etc. Experiment with different keywords. Try making the filters more specific or less specific and see what comes up. _(Tip: I personally like to start with a very vague keyword like "Javascript" and then slowly add more filters to narrow the results to <50 jobs before I start to look through them)_
+* Notice what job titles are coming up - are the jobs you're most interested in using the word "developer" instead of "engineer?" Or maybe you've realized that jobs that include "entry-level" or "early career" in the title are the ones you're the best fit for. Pay attention to these patterns!
+* Keep track of what recurring requirements to see what skills, tools, and experiences are in high demand. Do your favorite job postings ask for you to know Python? Are almost all of the jobs asking for you to be an expert with GitHub? If you have the required skills, take note that these words should be emphasized on your resume; if you don't have these skills, start making a plan to learn them (either through YouTube, online courses, or other resources).
+* Track your findings! Use a spreadsheet or app to track your favorite job roles or companies. This will help you identify patterns, make comparisons, and stay organized.
+
+Some things to take note of as you research jobs:
+
+1) **Recruiters**: Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
+
+If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
+
+2) **Job Scams:** In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
+
+No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
+
+And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flag is the non-communication (only via email or text) and almost immediately giving you an offer after a few interactions. If you are not sure, contact us! We are here to help.
+
+3) **Imposter Syndrome:** There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. So if this happens to you, look back at Step 1, and remember your strengths, your perseverance, and how far you've come! And also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try! 
 
 ### How to stay motivated in your job search?
 
@@ -92,25 +111,3 @@ Listening to podcast interviews of how people broke into tech can be very motiva
 
 **Time Splits.**
 You don’t need to spend 100% of your job hunting for jobs. Algorithm practice; Job Opportunity finding; Networking; Structured learning; Build a side project; Teach or mentor (at Code the Dream).
-
-### Recruiters
-
-Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
-
-If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
-
-**Job Scams**
-
-In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
-
-No company will hire you strictly via email. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
-
-And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flag is the non-communication (only via email) and almost immediate giving of an offer after a few interactions. If you are not sure, contact us, we are here to help.
-
-### Mock interviews
-
-You can get over a lot of nerves by just having a few friends put you through some mock interviews. You can even find some videos and other resources to coach you through a mock interview.
-
-Remember that they’re not merely assessing whether you can come up with the right solution. They’re also looking for your communication skills, eagerness to learn, and problem-solving process. 
-
-Some hiring managers are so open that you can even find out the kind of questions they like to ask, based on their own tweets and media appearances. Research them and practice answering them.
