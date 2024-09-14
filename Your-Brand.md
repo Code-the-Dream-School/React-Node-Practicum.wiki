@@ -6,13 +6,13 @@ You can think about your own brand as "what other people say about you when you'
 
 Imagine that for a moment. How would people describe you? Would this description differ if it came from close friends versus from a stranger who can access only your social media platforms? 
 
-Often, employers fit into this latter category. Because they don't know you, they rapidly make assumptions about you based on the few resources at their disposal: your resume and public-facing online profiles. 
+Often, employers fit into this latter category. Because they don't know you, they rapidly make assumptions about you based on the few resources at their disposal: **your resume and public-facing online profiles.**
 
-That's why it's important to start cultivating your public profile carefully, especially since this is a huge part of how you begin networking. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)”. Many jobs are not even posted on any job board or website. 
+That's why it's important to start cultivating your public profile carefully, especially since this is a huge part of how you begin networking. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)” since many jobs are not even posted on any job board or website. 
 
-The more aware you are of how your professional brand tells your story and helps you communicate your evolving and growing career experience, the more successful you will be in your ongoing career goals.
+The more aware you are of how your professional brand tells your story and helps you communicate your evolving career experience, the more successful you will be in your ongoing career goals.
 
-While we are talking about your professional branding assets, remember that employers can also review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process unless you have your privacy settings turned on. Make sure that all of your public-facing profiles are employer-friendly.
+_NOTE: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on! _
 
 ## Applicant Tracking Systems (ATS)
 
