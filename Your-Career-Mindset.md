@@ -94,7 +94,7 @@ The best way to answer these questions is to job search! At this point in time, 
 
 **5. Track your findings:** Use a spreadsheet or app to track your favorite job roles or companies. This will help you identify patterns, make comparisons, and stay organized.
 
-## What else should I be doing as I job search casually? 
+## What else should I know about job searching? 
 
 You'll likely come across a few things as you research your jobs. Here are some of the most common questions and answers:
 
