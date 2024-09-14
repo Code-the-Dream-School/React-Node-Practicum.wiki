@@ -260,6 +260,8 @@ Although it's impossible to know the specific questions that you're going to be 
 
 For example, you're going to be asked about your past work experience, your projects, and your salary expectations. Think about how you want to answer these questions before the interview so that you're ready to provide effective answers during the interview. 
 
+For my favorite, most comprehensive guide to answering the most common interview questions, read through [this advice here.](https://www.themuse.com/advice/interview-questions-and-answers).
+
 #### Tell me about yourself. / Walk me through your background. / Is there anything you'd like to share first?
 This is often the logical first question that you're asked during an interview. It helps the interviewer get to know you and establishes what follow-up questions they should ask you during the rest of the interview.
 
