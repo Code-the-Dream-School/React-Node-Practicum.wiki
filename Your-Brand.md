@@ -1,14 +1,14 @@
 Most employers will spend only a few seconds looking at your resume or an online profile, so you must make a good first impression. 
 
-### Personal branding
+## Personal branding
 
-Jeff Bezos defines a person's brand as "what other people say about you when you're not in the room." Think about that for a moment. How would people describe you? 
+You can think about your own brand as "what other people say about you when you're not in the room." Imagine that for a moment. How would people describe you? 
 
 Would this description differ if it came from close friends versus from a stranger who can access only your social media platforms? 
 
 Often, employers fit into this latter category. Because they don't know you, they rapidly make assumptions about you based on the few resources at their disposal: your resume and public-facing online profiles. 
 
-It's important to start networking as soon as you can. Most don’t realize how powerful a tool it can be because they don’t spend enough time on it. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)”. Many jobs (way over 25%) are not even posted on any job board or website. 
+It's important to start networking as soon as you can. Most don’t realize how powerful a tool it can be because they don’t spend enough time on it. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)”. Many jobs are not even posted on any job board or website. 
 
 Developing your resume and LinkedIn profile is an ongoing process, so never think of them as “completed”. Many who are looking for new employment only make one set of changes and then never touch them again until the next time they look for employment again. 
 
@@ -18,7 +18,7 @@ The more aware of how your professional brand tells your story and helps you com
 
 While we are talking about your professional branding assets, remember that employers can also review your social media profiles during the hiring process. So it's important to ensure that all of your public-facing profiles are employer-friendly. 
 
-### Applicant tracking systems
+## Applicant Tracking Systems (ATS)
 
 Before you start to write your resume, it's helpful to understand what applicant tracking systems are, how they work, and why they're important. 
 
