@@ -209,9 +209,10 @@ For each entry, include the following:
 * The school or organization name 
 * The years that you studied at that school or just the year that you graduated (if it's been more than 10 years, you don't need to include dates)
 * Your GPA, if you graduated less than 3 years ago AND it's a 3.5 or above. 
-* Any _relevant _awards, honors, fellowships, or classes
+* Any _relevant_ awards, honors, fellowships, or classes
 
 For example, your Code the Dream certificate may be added like this:
+
 **Intro to Programming Certificate (JavaScript, HTML, CSS) | Code the Dream | May 2024 - September 2024**
 
 ### Experience
