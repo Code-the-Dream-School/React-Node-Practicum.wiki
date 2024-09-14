@@ -38,7 +38,6 @@ Let's break each section down in more detail:
 
 **Skills:** Avoid just listing soft skills on your resume, and instead demonstrate and prove that you have that skill through your resume bullets. For example:
 ![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
-![](https://resumeworded.com/blog/content/images/2022/09/collaborationteamwork--1-.png)
 
 **Length:** Remember the golden rule of how resumes should look - they must be easy to skim! Keep your bullets concise, and no longer than 2 lines at most. 
 
