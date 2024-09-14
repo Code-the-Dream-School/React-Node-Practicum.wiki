@@ -12,7 +12,7 @@ That's why it's important to start cultivating your public profile carefully, es
 
 The more aware you are of how your professional brand tells your story and helps you communicate your evolving career experience, the more successful you will be in your ongoing career goals.
 
-_NOTE: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
+**_NOTE**: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
 
 ## Applicant Tracking Systems (ATS)
 
