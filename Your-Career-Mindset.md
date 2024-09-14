@@ -43,16 +43,6 @@ You should also ask yourself (and others) questions to help determine your caree
 
 **Listen** to podcasts (here is [a list of awesome dev podcasts](https://docs.google.com/document/d/1mFG8Ar2f2mEKJwFs4u21t8D3fRV_aR3cmadaz_FYiAo/edit?usp=sharing)). **Chat** on Reddit, Slack, and Twitter.
 
-### Why should you network?
-
-You should network not with the sole intention of “Hey, can you put me in as a referral if I buy you a coffee?” 
-
-Rather, ​​you want to find out what people do and think of the industry and their company, and where the coding [career roadmap](https://roadmap.sh/) you could fit. These are called [informational interviews](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/) (sometimes called just coffee chats) 
-
-People like to talk about themselves. Don’t ask for a job or a referral (unless they bring it up). If you are genuinely curious, they’ll bring it up themselves, and it will be their idea.
-
-Attend [meetups](https://www.meetup.com/) and conferences; you might run into someone who can give you a referral or even hiring managers who specifically go to these events to find people like you! Put the fact that you are looking on your site, LinkedIn, and Twitter bio.
-
 ### What should be your goal?
 
 Your goal is to have quality > quantity applications but to have REALLY GOOD reasons for each company because you’ve done your homework. 
