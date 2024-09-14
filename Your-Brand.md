@@ -20,6 +20,7 @@ Now that you have a rough draft of your resume, it's time to put on the finishin
 
 Work on rewording your bullets so that they follow this general formula:
 ![](https://resumeworded.com/assets/images/how-to-write-bullet-type-1.png)
+
 **Note**: Some resume writers say that _starting_ with the Metric or Result can be even better when you're able to word it that way! For example, "Achieved an 80% reduction in preparation time of standard client materials by creating a performance reporting template" or "Generated 70% more leads via email capture forms by overhauling Resume Worded's website in a redesign of its landing pages..."
 
 Let's break each section down in more detail:
@@ -36,10 +37,11 @@ Let's break each section down in more detail:
 * Did you work with a budget or increase profitability? (e.g. Saved $X by...)
 * Were you promoted or did you win an award? (e.g. Promoted within 6 months to Manager-level due to strong performance and organizational impact...)
 
-**Skills:** Avoid just listing soft skills on your resume, and instead demonstrate and prove that you have that skill through your resume bullets. For example:
-![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
-
 **Length:** Remember the golden rule of how resumes should look - they must be easy to skim! Keep your bullets concise, and no longer than 2 lines at most. 
+
+**Skills:** Avoid just listing soft skills on your resume, and instead demonstrate and prove that you have that skill through your resume bullets. For example:
+
+![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
 
 ### Customizing Your Application
 
