@@ -11,6 +11,19 @@ Networking is (and will continue to be) critical in this highly competitive job 
 
 ### Activity 2
 
+Continue polishing up your resume! Now is the time to add little details such as quantifying your bullets or reorganizing your skills section.
+
+Once you feel like you've done all you can, follow this checklist to proofread:
+* Read it out loud - does it make sense?
+* Remove any contractions.
+* Make sure acronyms or abbreviations are spelled out or common enough for even non-tech recruiters to understand.
+* Remove redundancy or non-relevant fluff.
+* Check punctuation for consistency.
+* Review all numbers for consistency.
+* Check font size and type, margins, spacing, and all formatting for (you guessed it!) consistency.
+
+### Activity 3
+
 Practice some of these questions with your team at your weekly career meeting. If you have your resume and LinkedIn profile ready, you can also have your mentor or teammates review if they have time.
 
 #### Tell me about yourself
