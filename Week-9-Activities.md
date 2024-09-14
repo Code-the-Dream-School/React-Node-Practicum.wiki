@@ -45,6 +45,10 @@ Before you can start thinking about applying for jobs, think about these first:
 #### Activity 3
 
 Start putting together your resume! 
+
+* Pick a resume template that you like.
+  * Don't overthink this! For how your resume looks, it's most important that the reader (and ATS) can find information quickly, not how "beautiful" or "unique" it is.
+
 1. Pick a resume template that you like.
   * Don't overthink this! For how your resume looks, it's most important that the reader (and ATS) can find information quickly, not how "beautiful" or "unique" it is.
 1. Start filling in what you can, such as contact info, project titles, work experience positions and company names, your main skills, etc. 
