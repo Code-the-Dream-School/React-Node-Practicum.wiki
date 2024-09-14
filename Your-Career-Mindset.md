@@ -38,15 +38,15 @@ The obvious problem with most "self-reflection" advice is that you often aren't 
 * What types of problems do you think I’m good at solving?
 * What aspect of practicum did you feel like I was best at?
 
-Ask yourself questions too! Things like:
+Ask **yourself** questions too! Things like:
 
 * What do I enjoy doing most?
 * What types of problems do I love solving?
 * What non-technical aspects of my current or previous jobs did I value most?
 * What aspect of practicum made me feel the most positive? Was it helping others? Solving a technical problem? Learning something new? Seeing my team grow?
 
-When you’re done talking to people you know, talk (or listen) to people you don’t know!
-You can:
+When you’re done talking to people you know, **talk (or listen) to people you don’t know!** You can:
+
 * Listen to podcasts (here is [a list of awesome dev podcasts](https://docs.google.com/document/d/1mFG8Ar2f2mEKJwFs4u21t8D3fRV_aR3cmadaz_FYiAo/edit?usp=sharing)). 
 * Chat on Reddit, Twitter, or in tech Slack or Discord groups.
 * Ask for your friends or family to introduce you to someone they know who’s working in tech.
@@ -54,11 +54,11 @@ You can:
 * Talk to people at [meetups](https://www.meetup.com/) and conferences; you might run into someone who can give you a referral or even hiring managers who specifically go to these events to find people like you! 
 * Put the fact that you are looking on your site, LinkedIn, and Twitter bio, and ask people for advice.
 
-This isn’t only important for your own self-reflection journey – this is also the beginning of a critical skill known as _networking_.
+This isn’t only important for your own self-reflection journey – this is also the beginning of a critical skill known as **networking**.
 
 ### Why should you network?
 
-Have you ever heard someone say something like, “oh, I just got really lucky because my old roommate’s parent’s neighbor happened to work here, so I got an interview through them!” That’s not luck – that’s networking!
+Have you ever heard someone say something like, _“oh, I just got really lucky because my old roommate’s parent’s neighbor happened to work here, so I got an interview through them!_” That’s not luck – that’s networking!
 
 According to research, **85% of vacancies are filled via referrals**. And you don’t have to be an outgoing extrovert in order to network – it’s as easy as asking your friends and family to connect you with someone that they know.
 
@@ -70,11 +70,9 @@ People like to talk about themselves! Don’t ask for a job or a referral (unles
 
 Once your friend or family member connects you with someone you want to do an informational interview with, you can send them an email, text, or message on LinkedIn like this:
 
-`Hi __,`
-`I'm working on pivoting into the tech field and am currently researching how to become a junior developer. [Name of the person you both know] shared that you're doing work about ___ at ___ Company, and I'm very interested in learning more. Would you be willing to have a brief conversation with me in the next couple of weeks? I'd love to ask you a few questions about your work and how you got to where you are now.`
-`If you're open to a 20-minute chat, here's a link into my calendar. I'd be very grateful for your insight: <Insert calender link>`
-`Thanks for your time,`
-`___`
+`Hi [Their Name], I'm working on pivoting into the tech field and am currently researching how to become a junior developer. [Name of the person you both know] shared that you're doing work about ___ at ___ Company, and I'm very interested in learning more. Would you be willing to have a brief conversation with me in the next couple of weeks? I'd love to ask you a few questions about your work and how you got to where you are now.
+If you're open to a 20-minute chat, here's a link into my calendar. I'd be very grateful for your insight: <Insert calender link>
+Thanks for your time, [Your Name]`
 
 Make sure you come prepared with questions and have done some research about the person and their organization! You can learn more about how to conduct a successful informational interview [here](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/).
 
