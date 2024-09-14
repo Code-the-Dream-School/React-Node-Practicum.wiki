@@ -147,22 +147,24 @@ The photo should reflect what you might look like when you go in for an intervie
 
 ![Example headshots / profile pictures](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/528282f4872c7506350a5fe9e707d525f7d9d5c3/headshots.png?raw=true)
 
-#### Background photo
+#### Background Photo
 The next thing to consider is customizing your background photo. This is the long photo that's displayed at the top of your LinkedIn profile. While it's okay to keep the generic image, uploading a background image can add visual interest to your profile and help it be more memorable to viewers.
 
 If you do choose to customize your background photo, try to choose one that has the same color scheme as your portfolio or resume. You can also use your background photo to keep a consistent brand, or you can pick an image that reflects your location or the industry that you're transitioning into. Just keep it professional, high quality, and simple—you want it to enhance your LinkedIn profile, not be a distraction.
 
-You can either use your own image or something that you find online, like from the free photo-sharing site [Unsplash](https://unsplash.com/). 
+You can either use your own image or something that you find online, like from the free photo-sharing site [Unsplash](https://unsplash.com/). Here are some examples below:
 
-#### Headline
-Next is your headline. This is the copy that you see below your name. LinkedIn automatically makes your headline the title of your current job. However, you can update it to reflect the job that you want, such as, "Frontend Developer," "FullStack Developer," or "UX Designer."
+![](https://img.fixthephoto.com/blog/images/gallery/news_preview_mob_image__preview_12607.jpg)
 
-#### About
+### Headline
+Your headline are the words that you see right below your name on your profile page. LinkedIn automatically makes your headline the title of your current job. However, you can update it to reflect the job that you want, such as, "Frontend Developer," "FullStack Developer," or "UX Designer."
+
+### About
 Like the summary section of your resume, the LinkedIn About section is an opportunity to control your story. Be strategic about what you write in this section, knowing that how you describe yourself influences the way that viewers think about you.
 
 Are you a former technical support person, or are you a frontend developer with expertise in a particular industry (finance, healthcare, etc.)? Are you a developer with a knack for design?
 
-Generally, you can use the summary section of your resume as a starting point. But because you're not limited by space, it's okay to expand. 
+Generally, you can use the summary section of your resume as a starting point. But because you're not limited by space, it's okay to expand and be a tiny bit less formal.
 
 For example, it's helpful to say what motivates you, share a relevant personal anecdote, or identify your top skills. You can demonstrate that you're someone who works well on a team, mention impressive projects, or provide links to your portfolio.
 
@@ -172,80 +174,68 @@ _I am a digital media entrepreneur, marketer, and full-stack web developer who l
 
 _My specialties are digital marketing, growth hacking, SEO, content creation, blogging, web design, full-stack web development, HTML, CSS, JavaScript, JQuery, Bootstrap, AngularJS, ReactJS, Drupal, UX/UI Design, Adobe Creative Suite (Photoshop, Illustrator, InDesign), design principles, color theory, wireframing, and digital media._
 
-#### Experience
-Your LinkedIn Experience section should mirror the experience section on your resume.
+### Experience (Copy & Paste Time!)
+Your LinkedIn Experience section should mirror the experience section on your resume. 
 
-While you need to manually write in your job title, company name, and location, and select your start and end dates, it's best to copy and paste the bulleted accomplishments on your resume for that job. 
+While you need to manually write in your job title, company name, and location, and select your start and end dates, you can copy and paste the bulleted accomplishments on your resume for that job. 
 
-LinkedIn doesn't have formatting options, so you can use hyphens (-) or dots (•) for bullets. When you finish adding entries, cross-reference them with the entries on your resume to ensure that they match.
+LinkedIn doesn't have formatting options, so you can **use hyphens (-) or dots (•) for bullets.** When you finish adding entries, cross-reference them with the entries on your resume to ensure that they match.
 
 You indeed have more space on your LinkedIn profile than on your resume, but that doesn't mean that an employer's attention is infinite. 
 
 Resist the temptation to overload your profile with unnecessary details or jobs that you had more than a decade ago. If you do choose to add more detail to your LinkedIn profile, it should be by adding accomplishments that are relevant to the job that you want but didn't have room for on your one-page resume.
 
-#### Education
+### Education
 Like your Experience section, your LinkedIn Education section should match the education entries on your resume.
 
-#### Skills & Endorsements
-We already had our activities for this section last week for endorsing other students' skills.
+### Skills & Endorsements
+You can add up to 50 skills in this section, and we recommend that you aim for that. Recruiters often use this section to search for candidates, so the more relevant skills you can add, the more likely you'll come up in their search.
 
-#### Recommendations
+After you have connected to all of your teammates in your group, you can **[endorse skills](https://www.linkedin.com/help/linkedin/answer/a565106)** for another person’s profile. 
+
+Do that for all of your teammates, and remind them to do it for you too!
+
+### Recommendations
 Since you're probably new to your chosen field, having someone vouch for you can be incredibly valuable.
 
 Your mentor is a good person to ask for a recommendation because they can verify that you've mastered the skills of your program before you graduate. A peer who you've collaborated with on a project, or someone who can speak to your professional skills, might also be good people to ask.
 
-#### LinkedIn connections
+### LinkedIn Connections
 Something to think about is how many people you're connected to on LinkedIn. The more connections that you have, the easier it is for you to get introductions to a company, and the easier it is for employers to find your profile. So be intentional.
 
-Search for and connect with past and current coworkers, past and current students from Code the Dream, your family, friends, and people you meet at networking events. LinkedIn also helps you find people to connect. Just click the My Network link in the top navigation. When the new page loads, you'll see a variety of people you may know.
+Search for and connect with past and current coworkers, past and current students from Code the Dream, your family, friends, and people you meet at networking events. LinkedIn also helps you find people to connect. Just click the "My Network" link in the top navigation. When the new page loads, you'll see a variety of people you may know.
 
 LinkedIn is far less personal than other social media platforms, and it is intended for networking. So, it's okay to extend and accept invitations to connect with other LinkedIn users, even if they're strangers.
 
-## Interviewing
+# Moving on to Interviewing!
 Interviewing is a key part of the hiring process. It can take more than dozens of applications to get a single interview, so it's important to make a good impression with every opportunity that you get. Luckily, there's a lot that you can do to prepare for your next interview, even before it's scheduled.
 
 Making a good impression at an interview starts with preparing for the interview before it happens. Some things you should do well in advance, and other things you should do on the day of the interview.
 
-#### Before the interview
+## Before the Interview
 Before the interview, get prepared by conducting some research, rehearsing your answers to common interview questions, and making a list of questions that you want to ask the interviewers.
 
-#### Researching the company
+### Research the Company
 Employers appreciate candidates who are familiar with their company and work. Take some time to review the company's website and blog, as well as any recent articles about the company that you can find online. You should be able to explain the work that they do and why you're interested in working for them.
 
-#### Researching your interviewers
+### Research your Interviewers
 Try to find out who's interviewing you and then check them out on LinkedIn. 
 
 Look at their backgrounds and figure out how long they've been at the company and in their job. Look for things that you have in common or that you find interesting about them. Knowing a little about your interviewers can give you clues about the types of questions that you can expect them to ask, and help you know what questions you should ask them. It can even provide some conversation topics to bond over during the informal, in-between moments of an interview.
 
-#### Reviewing the job listing
+### Review the Job Listing
 It might be a while between the time that you apply for a job and the time that you interview for that job. Always review the job listing so that you know exactly what the job is and what skills the employer is interested in. This will help you determine which relevant skills and projects you should highlight during the interview.
 
-#### Preparing your answers to common interview questions
-Although it's impossible to know the specific questions that you're going to be asked during an interview, there are common types of questions that arise in most interviews. 
+### Prepare Questions to Ask During the Interview
+Interviews should be **two-sided!** In most interviews, you are asked if you have any questions for your interviewers at the end of the interview. **Your answer should always be YES.** 
 
-For example, you're going to be asked about your past work experience, your projects, and your salary expectations. Think about how you want to answer these questions before the interview so that you're ready to provide effective answers during the interview. 
+Asking thoughtful questions is a good way for you to learn more about the company, and it's also a way for you to show your interest in the company and connect with your interviewers. 
 
-#### Preparing questions to ask during the interview
-Interviews should be two-sided. 
+While the employers are deciding if you're a good fit for their company, you're also trying to decide if the company and employers are a good fit for your life. Writing them down ahead of time and bringing them to the interview makes you look prepared. 
 
-While the employers are deciding if you're a good fit for their company, you're also trying to decide if the company and employers are a good fit for your life. This means that you should also come prepared with questions to ask the interviewers. Writing them down ahead of time and bringing them to the interview makes you look prepared. 
-
-#### Monitoring your nonverbal behavior
-In addition to your verbal answers, interviews are also paying attention to your nonverbal behavior during interviews. Here are a few things to keep in mind during your interview:
-* Maintain an upright posture. Sit up straight and roll your shoulders back. This communicates confidence and competence.
-* Face the interviewer with your body. This communicates that you're interested in the interviewer and invested in the conversation.
-* Uncross your arms. Open posture communicates that you're friendly and trustworthy.
-* Be still. Try not to fidget, swivel, or tap your fingers or feet. This communicates nervousness and can distract the interviewer.
-* Maintain eye contact. It's okay to blink (obviously), but you should look at your interviewers when you're answering questions, especially when they're talking. This communicates that you're listening and engaged.
-
-#### Keeping calm
-Interviewing can be stressful. It's important to know some techniques that can help you stay calm in a stressful environment. For example, you could try [striking a power pose](https://www.ted.com/talks/amy_cuddy_your_body_language_may_shape_who_you_are?language=en), listening to a fun playlist, or practicing [breathing exercises](https://www.healthline.com/health/box-breathing) before your interview. And, ultimately, remember that some interviews are meant to test your knowledge—so it's okay if you don't know the answer to every question.
-
-#### Asking questions
-In most interviews, you are asked if you have any questions for your interviewers. Your answer should always be yes. Asking thoughtful questions is a good way for you to learn more about the company, and it's also a way for you to show your interest in the company and connect with your interviewers. 
 In general, it's good to ask a couple of questions about the job, a couple of questions about the team that you'd be working with, and a couple of questions about the company's work culture. 
 
-#### Common questions to ask
+#### Common Questions to Ask
 * How would you describe a typical day?
 * What are some examples of projects that I would be involved with?
 * Is this an existing role, or is this a recently created position?
@@ -263,7 +253,14 @@ In general, it's good to ask a couple of questions about the job, a couple of qu
 * Can you describe the next steps in our interview process?
 * Is there anything else you would like from me that would help this process?
 
-#### Tell me about yourself
+**NOTE**: At the end of an interview or in your follow-up thank-you email, you should always ask **"What are next steps of the interview process and when should I expect to hear back from you?"**. That way, if you don't hear from the employer by the date and time that they stated, you can follow up accordingly.
+
+### Prepare Answers to Common Interview Questions
+Although it's impossible to know the specific questions that you're going to be asked during an interview, there are common types of questions that arise in most interviews. 
+
+For example, you're going to be asked about your past work experience, your projects, and your salary expectations. Think about how you want to answer these questions before the interview so that you're ready to provide effective answers during the interview. 
+
+#### Tell me about yourself. / Walk me through your background. / Is there anything you'd like to share first?
 This is often the logical first question that you're asked during an interview. It helps the interviewer get to know you and establishes what follow-up questions they should ask you during the rest of the interview.
 
 Your response should always include these components:
@@ -271,7 +268,7 @@ Your response should always include these components:
 * How your background connects you to your desired profession. Most employers want to know why you're changing careers, so it helps to briefly explain how your background led you to where you are today. This also allows you to highlight relevant experiences that the employer may have not realized.
 * How you're qualified for your desired profession. Highlight all of your relevant education and experience and transferrable skills. Make it clear that you have the skills that you need to do the job. Include any skills that you have that are on the job listing.
 
-#### Tell me about your past projects
+#### Tell me about your past projects.
 Employers often ask you questions about your past work or projects. This helps them gauge how transferable your experience is and assess your ability to communicate concepts and processes.
 
 This is an opportunity for you to bring up facts that show off your skills. Start with an overview of your practicum project (and other projects) then get into specifics. Focus on your specific contributions, how you solved problems, and your results.
@@ -285,7 +282,7 @@ Here's an example:
 
 _Though I've never missed a deadline, in the past, I've struggled with staying organized. I recently started adding every single thing on my to-do list to a Google calendar, which has made a huge difference. I'm also teaching myself how to use Kanban boards and project management software, like Asana._
 
-#### Answering behavioral questions
+#### Answering Behavioral Questions
 There's also a common _type_ of interview question that you should be aware of: behavioral questions. These questions are asked to determine how you might behave in a particular situation (hence _behavioral_ questions).
 
 To determine how you might behave, interviewers ask you either about your past experience in a given situation or how you would respond in a hypothetical situation. Here are some examples:
@@ -303,15 +300,30 @@ There is an infinite number of behavioral questions that interviewers can ask, b
 * How your work has made a positive impact.
 * How you build relationships with or manage stakeholders.
 
-
 Before the interview, think of situations from your past that you can refer to for each category. Ideally, think about the ways that you can answer these questions with your practicum experience; consider your projects, group assignments, or interactions with your mentor and fellow students. This allows you to answer the interviewer's questions _and_ remind them of your relevant skills and experience. 
 This is particularly important if you don't have prior experience in the field or are struggling to think of transferable examples.
 
-#### Following up after interviews
-You might assume that the interview is over once you hang up or leave, but that's incorrect. After every interview, you should follow up—both to thank the interviewer and to stay updated about next steps.
+## During the Interview
 
-#### Following up to thank the interviewers
-Send a follow-up thank-you email within 24 hours of your interview.
+### Monitor your Nonverbal Behavior
+In addition to your verbal answers, interviews are also paying attention to your nonverbal behavior during interviews. Here are a few things to keep in mind during your interview:
+* Maintain an upright posture. Sit up straight and roll your shoulders back. This communicates confidence and competence.
+* Face the interviewer with your body. This communicates that you're interested in the interviewer and invested in the conversation.
+* Uncross your arms. Open posture communicates that you're friendly and trustworthy.
+* Be still. Try not to fidget, swivel, or tap your fingers or feet. This communicates nervousness and can distract the interviewer.
+* Maintain eye contact. It's okay to blink (obviously), but you should look at your interviewers when you're answering questions, especially when they're talking. This communicates that you're listening and engaged.
+
+### Keep Calm
+Interviewing can be stressful. It's important to know some techniques that can help you stay calm in a stressful environment. For example, you could try [striking a power pose](https://www.ted.com/talks/amy_cuddy_your_body_language_may_shape_who_you_are?language=en), listening to a fun playlist, or practicing [breathing exercises](https://www.healthline.com/health/box-breathing) before your interview. And, ultimately, remember that some interviews are meant to test your knowledge — so it's okay if you don't know the answer to every question.
+
+## After the Interview
+
+### Follow Up After Interviews
+You might assume that the interview is over once you hang up or leave, but that's incorrect. After every interview, you should follow up — both to thank the interviewer and to stay updated about next steps.
+
+#### Send a Thank You Email
+Send a follow-up thank-you email **within 24 hours of your interview**.
+
 Your thank-you message should include the following:
 * Gratitude
 * Excitement about the job
@@ -319,11 +331,8 @@ Your thank-you message should include the following:
 * An invitation to contact you if the interviewer has additional questions
 * Enthusiasm about the next step in the interview process
 
-
-
-
 #### Thank you email templates
-#### Example template 1
+#### Example Template 1
 ```
 Dear [Name],
 
@@ -339,7 +348,7 @@ Thanks again for your time, and I look forward to hearing from you soon. In the 
 if you have any questions, please let me know. 
 ```
 
-#### Example template 2
+#### Example Template 2
 ```
 Hi, [Interviewer Name],
 
@@ -356,7 +365,7 @@ Kind regards,
 [Your Name]
 ```
 
-#### Example template 3
+#### Example Template 3
 ```
 Dear [Mr./Ms. Name],
 
@@ -375,12 +384,15 @@ Sincerely,
 [Your Name]
 ```
 
-#### Following up when you don't get a response
+### Follow Up When You Don't Get A Response
 Sometimes employers get busy and forget to follow up with you. 
 
-#### Don't take it personally. 
-Instead, be proactive and follow up with them. At the end of an interview or in your follow-up thank-you email, you should always ask what and when the next step of the interview process is. That way, if you don't hear from the employer by the date and time that they stated, you can follow up.
+**Don't take it personally. **
 
-Allow yourself two check-ins for every step of the interview process. And leave about five business days between each of those check-ins. If the employer doesn't respond after the second check-in, move on to the next opportunity.
+Instead, be proactive and follow up with them. 
 
-It's generally best practice to follow up via email with your recruiting contact or the last person you interviewed with. Keep your follow-up short and professional. Don't make assumptions and don't indicate any anger or frustration; there's probably a good reason why they haven't gotten back to you.
+Allow yourself two check-ins for every step of the interview process. And leave about 5-10 business days between each of those check-ins. If the employer doesn't respond after the second check-in, **move on** to the next opportunity.
+
+It's generally best practice to follow up via email with your recruiting contact or the last person you interviewed with. 
+
+Keep your follow-up short and professional. Don't make assumptions and don't indicate any anger or frustration; there's probably a good reason why they haven't gotten back to you.
