@@ -122,7 +122,7 @@ At this point, you should now have completed research about yourself AND researc
 
 At this early stage, focus on putting together a resume _draft_. Get all the information on the page first. We'll worry about the details and aesthetics later!
 
-## Resume Style
+## Picking A Resume Style
 
 There are so many wonderful templates out there nowadays, so unless you truly love designing resumes, there is no need for you to make one from scratch. Here are Code the Dream's recommended resumes:
 
@@ -140,7 +140,7 @@ You may also choose a Google Doc template with the following steps:
 4. Select one that you like (you can change the color/font style for each of them). **NOTE**: _2-column resumes are less readable by Applicant Tracking Systems (ATS) and are more challenging to format and edit. We tend to discourage their usage._
 6. Add your information into the resume.
 
-# Resume Style Guidelines
+## Style Guidelines
 
 Although there is lots of room for creativity and personal preference, below are some guidelines that you should always follow for an easy-to-read resume.
 
@@ -180,3 +180,100 @@ So, whatever you choose to do, be consistent and as detail-oriented as possible.
 * If one of your dates is written out (e.g. October 2024) and the other one is written as numbers (e.g. 10/2024), you need to pick one and be consistent throughout.
 
 Review your typefaces, font sizes, heading styling and formatting, margin alignments, dates, and bullet point styles. Ensure that all of the styles you apply are consistent throughout your resume. 
+
+## Resume Content
+
+Let's start filling in blanks in your resume template! Although every resume is different and advice on this is subjective, all resumes should include most or all of the sections described (the following sections are listed from easiest to fill out to hardest, NOT in the order that it should be on your resume!)
+
+### Contact Information
+Start with the easiest section! Using the template you've chosen, fill in your contact information at the top of your resume. This should include:
+* Your first and last name (this is what you choose to go by or what you want to be called - it does NOT need to be your legal name)
+* Your city and state of residence (but not your full address!)
+* Your phone number
+* Your email address. This email address should be a professional one, meaning that it includes some version of your name and has no reference to personal or unprofessional information. Gmail is recommended over older emails like AOL or Hotmail.
+* The URL to your LinkedIn, personal website or portfolio, and/or GitHub profile. 
+
+### Skills
+Next, fill in your Skills section with a list of 6 to 12 of your top relevant skills, ordered from most relevant to least. This section should contain:
+* All programming languages you learned from CTD and outside of CTD ,
+* All technical software, frameworks, or other tools that may be relevant (e.g. GitHub).
+* Non-technical skills are optional, but if they are listed, they should be after the technical skills. 
+
+If it makes sense and would look more organized, sort your skills into categorized lists. Here are some options below:
+
+**By Category:**
+* **Languages:** JavaScript, HTML, CSS, Python, Node.js, Express.js
+* **Project Management Tools:** GitHub, Trello, Jira, Kanban
+* **Areas of Knowledge:** Backend Development, Design, Algorithms, Agile (Scrum), Unit Testing, Debugging
+
+**By Proficiency Level**
+* **Expert in:** JavaScript, HTML, CSS, Git, GitHub
+* **Proficient in:** Python, Node.js, Express.js
+* **Familiar with:** Trello, Jira, Kanban
+
+### Education
+For a general guide, the education section should include any undergraduate and graduate degrees as well as _relevant_ certifications or courses.   
+
+For each entry, include the following: 
+* The type of degree that you earned (Associate, Bachelor, Masters, etc.) and the major topic of your study 
+* The school or organization name 
+* The years that you studied at that school or just the year that you graduated (if it's been more than 10 years, you don't need to include dates)
+* Your GPA, if you graduated less than 3 years ago AND it's a 3.5 or above. 
+* Any _relevant _awards, honors, fellowships, or classes
+
+For example, your Code the Dream certificate may be added like this:
+**Intro to Programming Certificate (JavaScript, HTML, CSS) | Code the Dream | May 2024 - September 2024**
+
+### Experience
+The purpose of your experience section is twofold. You want to show employers two things:
+* You have relevant and transferable experience
+* That you don't just do your job — you get results
+
+This means that you should be strategic about what you include. You don't need to include every past job, task, or responsibility. Rather, you should focus on your relevant and transferable accomplishments within your previous jobs.
+
+For each past job, include the following information:
+* Your job title
+* The company's name
+* The dates that you worked that job
+* A bulleted list that highlights three or four of your accomplishments
+
+When writing bullet points, try to start each bullet point with an action verb, like developed, created, led, or managed. 
+
+**Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see examples.**
+
+When developing bullet points for your resume, consider the following information: 
+* **Start with an action verb**: Each bullet should begin with a strong action verb like developed, created, or managed. Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see examples.
+* **Achievement**: Focus on what you achieved, not what you were assigned.
+* **Impact**: Try to quantify your work where possible. Provide numbers to highlight the importance of certain outcomes or tasks.   
+* **Skills**: Focus on skills instead of tasks. Using strong action verbs to start each bullet allows you to highlight different skills. If possible, each bullet on your resume should start with a different action verb. 
+* **No personal pronouns**: Avoid pronouns like I, she, he, they, me, etc. 
+* **Tense**: Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished.
+
+Examples are the easiest way to illustrate this, so here are a few below:
+https://www.youtube.com/watch?v=cfaeND8Qmuo&t=17s 
+![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples-action-verbs/junior-software-engineer.jpeg)
+
+### Projects
+List the project(s) you have contributed to! This includes your practicum project, any previous coding projects from school or work, and even personal coding projects you've worked on in your free time (as long as they're professional and relevant of course).
+
+Projects can be listed under experience or in a separate projects section depending on your actual previous job experience. However, no matter where the projects are listed it is important to include the below items when highlighting your relevant project work: 
+
+* The project's name
+* A URL for the project GitHub if possible
+* Start and end dates of the project (if currently working on it, put "[start date]-Present")
+* The tech languages you used, 
+* At least 2-5 bullets that describe what the project is, how you created it, and what the result was,
+* Optional: Your role if relevant (e.g. Solo Developer, Team Lead, Frontend Developer, Java Developer, etc.),
+
+See here for examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)
+
+The STAR method is also a helpful way to list information, which is an abbreviation for Situation, Task, Action, and Result. 
+
+* Situation: A one-line description of the project 
+* Task: What you were charged with doing to complete the project 
+* Action: The steps you took to complete the task, including relevant technologies and methods
+* Result: The outcome of your actions (preferably with a quantifiable impact) 
+
+
+
+
