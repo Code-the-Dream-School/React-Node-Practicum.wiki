@@ -47,21 +47,16 @@ Work on rewording your bullets so that they follow this general formula:
 
 Now that your bullets are polished, let's discuss how to customize your resume for a specific job. While this can take additional time, customizing can sometimes be worth it if it's a job you want very much! 
 
-But strike a balance that works for you - **applying for a job with a half perfect resume is always better than not applying at all because you took too long customizing your application.**
+But strike a balance that works for you - **applying for a job with an imperfect resume is ALWAYS better than not applying at all** because you took too long customizing your application and the job posting was taken down.
 
 The easiest parts of your resume to customize are 
 1. Your Skills section, and
 2. Your Summary section.
 
-## Applicant Tracking Systems (ATS)
+## Skills
 
-As we start to polish up your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
+## Summary
 
-An _Applicant Tracking System_, or ATS, is a software application that electronically scans your resume for certain keywords and phrases to see if you're a match for a specific job listing.
-
-Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
-
-As you develop your resume, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. Your resume should be designed with an ATS in mind, including clearly labeled sections, easy-to-read fonts, reverse chronological order, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications.
 
 ## LinkedIn
 
