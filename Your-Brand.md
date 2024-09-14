@@ -98,6 +98,20 @@ _Dynamic Web Developer with 3 years of experience in designing and developing us
 
 To read more on resume summaries or see a visual example, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
+### Cover Letter
+
+Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
+
+To craft a basic cover letter, you can read this tutorial [here](https://www.myperfectresume.com/career-center/cover-letters/how-to/write).
+
+**Some quick tips:**
+* Always keep it to only one page.
+* Always adhere to the job posting's specific guidelines. If they tell you to submit your cover letter as a PDF, do it. If they tell you specifically to NOT submit a cover letter, than don't submit one. Failure to follow explicit instructions can result in the employer assuming you can't follow directions.
+* Explain why you want the job at the specific company - you can mention your interest in the company's mission, values, or goals. 
+* Emphasize your top accomplishments and experiences relevant to the role. 
+* Provide specific examples of your relevant skills and accomplishments that align directly with the job description.
+* Optional: You can address employment gaps and career transitions by explaining how these unique experiences have contributed to your qualifications and make you a stronger candidate for the position.
+
 ## LinkedIn
 
 Your LinkedIn profile is essentially an online version of your resume, but better! It's interactive, follows a standardized format, isn't limited to a couple of pages, and allows you to attach work samples. 
