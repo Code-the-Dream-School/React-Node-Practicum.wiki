@@ -49,13 +49,52 @@ Now that your bullets are polished, let's discuss how to customize your resume f
 
 But strike a balance that works for you - **applying for a job with an imperfect resume is ALWAYS better than not applying at all** because you took too long customizing your application and the job posting was taken down.
 
-The easiest parts of your resume to customize are 
-1. Your Skills section, and
-2. Your Summary section.
+To start with customizing, read through the job description and pick out the keywords. 
+
+Keywords are words or phrases that describe what the employer is looking for in a candidate. This can include:
+* Role titles like "fullstack" or "developer" 
+* Hard and soft skills like "Ruby on Rails" or "creativity" 
+* Areas of knowledge like "customer engagement" or "data analytics" 
+* Certain experience like "5+ years of experience" or "Bachelor's degree"
+
+Yes, this will mean that you will have a lot of keywords to choose from - narrow down your list to just the keywords you know you have experience in or knowledge of.
+
+Some people like to use tricks for this to make it easier or faster, such as:
+* **The Word Cloud Technique**, which you can learn more about here: [https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily](https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily)
+* **ChatGPT:** While you could use ChatGPT to write the entire resume, it's typically best if you use ChatGPT as a helpful tool rather than rely on it 100%. One of the best ways to use it without having it write your bullets for you in a robotic way is to copy and paste the job description into ChatGPT and ask it something along the lines of: "Based on this job description, please list the top 20 most relevant and important keywords that the perfect candidate would have for this job."
 
 ## Skills
 
+Now that you have a list of keywords from the job description, the easiest parts of your resume to add these in are:
+1. Your Skills section, 
+2. Your Summary section, and
+3. Your Cover Letter.
+
+For your Skills section, you can plug in the keywords that you may not have included before. If it makes sense and would look more organized, you may also sort your skills into categorized lists. Here are some examples below:
+
+**By Category:**
+* **Languages:** JavaScript, HTML, CSS, Python, Node.js, Express.js
+* **Project Management Tools:** GitHub, Trello, Jira, Kanban
+* **Areas of Knowledge:** Backend Development, Design, Algorithms, Agile (Scrum), Unit Testing, Debugging
+
+**By Proficiency Level**
+* **Expert in:** JavaScript, HTML, CSS, Git, GitHub
+* **Proficient in:** Python, Node.js, Express.js
+* **Familiar with:** Trello, Jira, Kanban
+
+**NOTE**: Same rule as before with bullets - **no list should be longer than 2 lines.** If it's longer than 2 lines, you need to make more categories for your skills to make it more readable.
+
 ## Summary
+
+Plugging in those keywords into your Summary is fairly simple as well. 
+
+![](https://cdn-blog.novoresume.com/articles/resume-summary/resume-summary-formula.webp)
+
+Example:
+
+"Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios."
+
+To read more on resume summaries, you can visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 
 ## LinkedIn
