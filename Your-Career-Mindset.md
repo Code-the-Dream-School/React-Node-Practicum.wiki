@@ -250,8 +250,12 @@ When developing bullet points for your resume, consider the following informatio
 * **Tense**: Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished.
 
 Examples are the easiest way to illustrate this, so here are a few below:
-https://www.youtube.com/watch?v=cfaeND8Qmuo&t=17s 
-![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples-action-verbs/junior-software-engineer.jpeg)
+
+![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples-action-verbs/junior-software-developer.jpeg)
+
+![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples/entry-level-software-developer.jpeg)
+
+Video: https://www.youtube.com/watch?v=cfaeND8Qmuo&t=17s 
 
 ### Projects
 List the project(s) you have contributed to! This includes your practicum project, any previous coding projects from school or work, and even personal coding projects you've worked on in your free time (as long as they're professional and relevant of course).
