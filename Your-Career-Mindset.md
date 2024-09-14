@@ -186,7 +186,9 @@ Review your typefaces, font sizes, heading styling and formatting, margin alignm
 Let's start filling in blanks in your resume template! Although every resume is different and advice on this is subjective, all resumes should include most or all of the sections described (the following sections are listed from easiest to fill out to hardest, NOT in the order that it should be on your resume!)
 
 ### Contact Information
-Start with the easiest section! Using the template you've chosen, fill in your contact information at the top of your resume. This should include:
+Start with the easiest section! Using the template you've chosen, fill in your contact information at the top of your resume. 
+
+This should include:
 * Your first and last name (this is what you choose to go by or what you want to be called - it does NOT need to be your legal name)
 * Your city and state of residence (but not your full address!)
 * Your phone number
@@ -195,21 +197,9 @@ Start with the easiest section! Using the template you've chosen, fill in your c
 
 ### Skills
 Next, fill in your Skills section with a list of 6 to 12 of your top relevant skills, ordered from most relevant to least. This section should contain:
-* All programming languages you learned from CTD and outside of CTD ,
+* All programming languages you learned from CTD and outside of CTD,
 * All technical software, frameworks, or other tools that may be relevant (e.g. GitHub).
 * Non-technical skills are optional, but if they are listed, they should be after the technical skills. 
-
-If it makes sense and would look more organized, sort your skills into categorized lists. Here are some options below:
-
-**By Category:**
-* **Languages:** JavaScript, HTML, CSS, Python, Node.js, Express.js
-* **Project Management Tools:** GitHub, Trello, Jira, Kanban
-* **Areas of Knowledge:** Backend Development, Design, Algorithms, Agile (Scrum), Unit Testing, Debugging
-
-**By Proficiency Level**
-* **Expert in:** JavaScript, HTML, CSS, Git, GitHub
-* **Proficient in:** Python, Node.js, Express.js
-* **Familiar with:** Trello, Jira, Kanban
 
 ### Education
 For a general guide, the education section should include any undergraduate and graduate degrees as well as _relevant_ certifications or courses.   
@@ -237,19 +227,23 @@ For each past job, include the following information:
 * The dates that you worked that job
 * A bulleted list that highlights three or four of your accomplishments
 
-When writing bullet points, try to start each bullet point with an action verb, like developed, created, led, or managed. 
+When developing the rest of your bullet points, consider the following information: 
 
-**Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see examples.**
+* **Action Verbs:** Begin each bullet with an action verb, like developed, created, led, or managed. Avoid vague and passive verbs like "worked," or "was responsible for." You can visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples, but it's also fine to leave this for next week.
 
-When developing bullet points for your resume, consider the following information: 
-* **Start with an action verb**: Each bullet should begin with a strong action verb like developed, created, or managed. Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see examples.
-* **Achievement**: Focus on what you achieved, not what you were assigned.
-* **Impact**: Try to quantify your work where possible. Provide numbers to highlight the importance of certain outcomes or tasks.   
-* **Skills**: Focus on skills instead of tasks. Using strong action verbs to start each bullet allows you to highlight different skills. If possible, each bullet on your resume should start with a different action verb. 
+* **Order**: Your first bullet should provide the most basic and necessary information (For work experiences, what did you spend most of your time doing and for what purpose? For projects, what were you creating and what languages did you use?)
+
+* **Achievement:** For your subsequent bullets, focus on what you achieved, not what you were assigned. Examples are provided in the pictures below.
+
 * **No personal pronouns**: Avoid pronouns like I, she, he, they, me, etc. 
+
 * **Tense**: Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished.
 
-Examples are the easiest way to illustrate this, so here are a few below:
+* **Impact**: Try to add numbers to your bullets when possible. Quantifying your work helps highlight the importance of certain outcomes or tasks. We will discuss this in more detail next week, so don't worry about it as much for now.   
+
+* **Skills**: Focus on skills instead of tasks. Using strong action verbs to start each bullet allows you to highlight different skills. If possible, each bullet on your resume should start with a different action verb. 
+
+Examples are the easiest way to illustrate these ideas, so here are a few below:
 
 ![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples-action-verbs/junior-software-developer.jpeg)
 
