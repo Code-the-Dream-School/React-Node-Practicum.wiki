@@ -45,7 +45,9 @@ Before you can start thinking about applying for jobs, think about these first:
 #### Activity 3
 
 Start putting together your resume! 
-1. Pick a resume template that you like - don't overthink this! The most important aspect of your resume style is that the reader (and ATS) need to be able to find information quickly.
-1. Start filling in what you can, such as contact info, project titles, work experience positions and company names, your main skills, etc. Feel free to skip the harder sections for now.
-1. Give a brief description of each project and work experience. We will work on perfecting them next week!
+1. Pick a resume template that you like.
+  * Don't overthink this! For how your resume looks, it's most important that the reader (and ATS) can find information quickly, not how "beautiful" or "unique" it is.
+1. Start filling in what you can, such as contact info, project titles, work experience positions and company names, your main skills, etc. 
+  * Feel free to skip the harder sections for now. Your goal is to get a resume _draft _ ready, not achieve perfection.
+1. Give a brief description of each project and work experience. We will work on polishing them more next week!
 
