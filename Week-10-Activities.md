@@ -26,7 +26,7 @@ Once you feel like you've done all you can, follow this checklist to proofread:
 
 Practice some of these questions with your team at your weekly career meeting. If you have your resume and LinkedIn profile ready, you can also have your mentor or teammates review if they have time.
 
-For the best advice on how to answer the most common questions, visit [this page here.](https://www.themuse.com/advice/behavioral-interview-questions-answers-examples)
+For the best advice on how to answer the most common questions, visit [this page here.](https://www.themuse.com/advice/interview-questions-and-answers)
 
 #### Tell me about yourself.
 * Who I am now (program)
