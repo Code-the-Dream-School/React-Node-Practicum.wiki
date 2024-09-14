@@ -116,13 +116,6 @@ And yes, just because they have a legit company profile on LinkedIn and a websit
 
 There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. So if this happens to you, look back at Step 1, and remember your strengths, your perseverance, and how far you've come! And also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try! 
 
-## How do I stay motivated in my job search?
+# Step 3: Putting It All Together In A Resume
 
-**Use social pressure.**
-Do a weekly standup with a small group. Go around and say what you did that week, what results you’ve had, and what your plans are for the next week. 
-
-**Listen to podcasts.**
-Listening to podcast interviews of how people broke into tech can be very motivational. It helps you realize there are thousands of people going through what you are going through right now.
-
-**Time Splits.**
-You don’t need to spend 100% of your job hunting for jobs. Algorithm practice; Job Opportunity finding; Networking; Structured learning; Build a side project; Teach or mentor (at Code the Dream).
+At this point, you should now have completed research about yourself AND research about what jobs are out there. The last step is about connecting these two things together. Specifically, we'll discuss how to put them together in your resume first.
