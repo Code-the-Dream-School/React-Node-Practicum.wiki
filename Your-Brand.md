@@ -1,6 +1,4 @@
-Most employers will spend only a few seconds looking at your resume or an online profile, so you must make a good first impression. 
-
-## Personal Branding
+### Personal Branding
 
 You can think about your own brand as "what other people say about you when you're not in the room." 
 
@@ -14,6 +12,13 @@ The more aware you are of how your professional brand tells your story and helps
 
 _**Note**: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
 
+### Strengthening Your Application
+
+Now that you have a rough draft of your resume, it's time to put on the finishing touches to polish it up!
+
+**Action Verbs: **For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. Try to avoid using the same verb more than once if possible. Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
+
+
 ## Applicant Tracking Systems (ATS)
 
 As we start to polish up your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
@@ -22,7 +27,7 @@ An _Applicant Tracking System_, or ATS, is a software application that electroni
 
 Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
 
-As you develop your resume, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. Your resume should be designed with an ATS in mind, including clearly labeled sections, easy-to-read fonts, reverse chronological order, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications.   
+As you develop your resume, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. Your resume should be designed with an ATS in mind, including clearly labeled sections, easy-to-read fonts, reverse chronological order, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications.
 
 ## LinkedIn
 
