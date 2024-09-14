@@ -344,7 +344,6 @@ Your thank-you message should include the following:
 * An invitation to contact you if the interviewer has additional questions
 * Enthusiasm about the next step in the interview process
 
-#### Thank you email templates
 #### Example Template 1
 ```
 Dear [Name],
@@ -408,4 +407,4 @@ Allow yourself two check-ins for every step of the interview process. And leave 
 
 It's generally best practice to follow up via email with your recruiting contact or the last person you interviewed with. 
 
-Keep your follow-up short and professional. Don't make assumptions and don't indicate any anger or frustration; there's probably a good reason why they haven't gotten back to you.
+Keep your follow-up short and professional. Don't make assumptions and don't indicate any anger or frustration; there's probably a good reason why they haven't gotten back to you that's entirely out of anyone's control.
