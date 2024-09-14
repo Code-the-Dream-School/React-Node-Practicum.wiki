@@ -48,11 +48,8 @@ Start putting together your resume!
 
 * Pick a resume template that you like.
   * Don't overthink this! For how your resume looks, it's most important that the reader (and ATS) can find information quickly, not how "beautiful" or "unique" it is.
-
-
 * Start filling in what you can.
   * Start with the easy stuff, like contact info, project titles, work experience positions and company names, your main skills, etc. 
   * Feel free to skip the harder sections for now. Your goal is to get a resume _draft _ ready, not achieve perfection.
-
 * Add a brief description of each project and work experience.
   * We will work on polishing them more next week!
