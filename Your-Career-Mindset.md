@@ -280,11 +280,13 @@ To create your summary, you should do the following steps:
 * Highlight some relevant achievement that is interesting or transferable about your background.
 * Don't use personal pronouns (such as I, s/he/they, and my). 
 
-This focuses your resume and immediately communicates to employers that it's worthwhile for them to continue considering you. Here's an example below:
+This focuses your resume and immediately communicates to employers that it's worthwhile for them to continue considering you. Here's are some examples below:
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/05/06/web-developer-resume-summary.png)
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2023/12/07/product-designer-resume-summary-examples.png)
+
+![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/02/12/content-manager-resume-summary-examples.png)
 
 ## Conclusion
 
