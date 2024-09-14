@@ -44,10 +44,8 @@ Before you can start thinking about applying for jobs, think about these first:
 
 #### Activity 3
 
-Networking is (and will continue to be) critical in this highly competitive job market. The “hidden” job market is a real thing and many companies only hire internal or through referrals. Just like all things, networking takes time, but you have to take those first steps to start.
+Start putting together your resume! 
+1. Pick a resume template that you like - don't overthink this! The most important aspect of your resume style is that the reader (and ATS) need to be able to find information quickly.
+1. Start filling in what you can, such as contact info, project titles, work experience positions and company names, your main skills, etc. Feel free to skip the harder sections for now.
+1. Give a brief description of each project and work experience. We will work on perfecting them next week!
 
-1. Create a LinkedIn profile (if you don’t already have one)
-1. Connect with everyone on your team, and post your LinkedIn profile URL in the practicum channel for others to connect with you.
-1. Ask for LinkedIn recommendations. It can be your mentor, teammate, etc
-1. After you have connected to all of your teammates in your group, you can [endorse skills](https://www.linkedin.com/help/linkedin/answer/a565106) of another person’s profile. Do that for all of your teammates. 
-1. If you have questions about LinkedIn, you can ask me or your mentor(s).
