@@ -137,7 +137,7 @@ You may also choose a Google Doc template with the following steps:
 1. Log into your Gmail account.
 2. Click this link: https://docs.google.com/document/u/0/?tgif=c&ftv=1 
 3. Scroll down until you see the “Resume” category for the free templates.
-4. Select one that you like (you can change the color/font style for each of them). **NOTE**: _2-column resumes are less readable by ATS and are more challenging to format and edit. We tend to discourage their usage._
+4. Select one that you like (you can change the color/font style for each of them). **NOTE**: _2-column resumes are less readable by Applicant Tracking Systems (ATS) and are more challenging to format and edit. We tend to discourage their usage._
 6. Add your information into the resume.
 
 # Resume Style Guidelines
