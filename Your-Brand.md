@@ -86,14 +86,17 @@ For your Skills section, you can plug in the keywords that you may not have incl
 
 ## Summary
 
-Plugging in those keywords into your Summary is fairly simple as well. 
-![](https://drive.google.com/file/d/1l-BgkXdiKNFRXYqPenZR7pYWsfP0M9uH/view?usp=sharing)
-Example:
+You can also plug keywords into your Summary as well.
 
-"Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios."
+**Resume Summary Formula**
 
-To read more on resume summaries, you can visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
+`Adjective(s) + Job Title + Your Experience. [Describe how you can help the employer/company]. [Provide at least one top relevant achievement or qualification].`
 
+**Example:**
+
+_Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios._
+
+To read more on resume summaries or see a visual example, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 ## LinkedIn
 
