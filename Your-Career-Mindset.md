@@ -275,14 +275,16 @@ The STAR method is also a helpful way to list information, which is an abbreviat
 After your contact information, you should include a paragraph that briefly tells employers who you are and what skills you offer. Writing a summary is tricky, so we're leaving it for last!
 
 To create your summary, you should do the following steps:
-* Introduce yourself using the title of the job that you're applying to.
-* List your relevant qualifications and skills.
-* Highlight something interesting or transferable about your background.
+* Describe yourself using the title of the job that you're applying to.
+* List your relevant experience, qualifications, and skills.
+* Highlight some relevant achievement that is interesting or transferable about your background.
 * Don't use personal pronouns (such as I, s/he/they, and my). 
 
 This focuses your resume and immediately communicates to employers that it's worthwhile for them to continue considering you. Here's an example below:
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/05/06/web-developer-resume-summary.png)
+
+![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2023/12/07/product-designer-resume-summary-examples.png)
 
 ## Conclusion
 
