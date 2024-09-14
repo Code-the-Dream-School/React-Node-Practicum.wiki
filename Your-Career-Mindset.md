@@ -140,6 +140,16 @@ You may also choose a Google Doc template with the following steps:
 4. Select one that you like (you can change the color/font style for each of them). **NOTE**: _2-column resumes are less readable by Applicant Tracking Systems (ATS) and are more challenging to format and edit. We tend to discourage their usage._
 6. Add your information into the resume.
 
+## What are Applicant Tracking Systems (ATS)?
+
+As we start to create your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
+
+An _Applicant Tracking System_, or ATS, is a software application that electronically scans your resume for certain keywords and phrases to see if you're a match for a specific job listing.
+
+Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
+
+As you select your resume template, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. This includes clearly labeled sections, easy-to-read fonts, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications, but we will discuss this in detail next week.
+
 ## Style Guidelines
 
 Although there is lots of room for creativity and personal preference, below are some guidelines that you should always follow for an easy-to-read resume.
