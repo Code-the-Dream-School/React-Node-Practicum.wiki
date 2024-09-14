@@ -30,7 +30,7 @@ So grab a notebook, sit down, and start reflecting—your future self will thank
 
 ### Where to Start? Talk!
 
-The obvious problem with most "self-reflection" advice is that you often aren't fully aware of what you like or what you are good at. **So: Talk.**
+The obvious problem with most "self-reflection" advice is that you often aren't fully aware of what you like or what you are good at. So: **Talk.**
 
 **Talk** to your practicum team and mentors. **Talk** to friends. **Talk** to family. **Talk** with the people who know you best and ask them:
 
@@ -38,14 +38,14 @@ The obvious problem with most "self-reflection" advice is that you often aren't 
 * What types of problems do you think I’m good at solving?
 * What aspect of practicum did you feel like I was best at?
 
-Ask **yourself** questions too! Things like:
+**Ask yourself questions too!** Things like:
 
 * What do I enjoy doing most?
 * What types of problems do I love solving?
 * What non-technical aspects of my current or previous jobs did I value most?
 * What aspect of practicum made me feel the most positive? Was it helping others? Solving a technical problem? Learning something new? Seeing my team grow?
 
-When you’re done talking to people you know, **talk (or listen) to people you don’t know!** You can:
+After talking to people you know, **talk (or listen) to people you don’t know!** You can:
 
 * Listen to podcasts (here is [a list of awesome dev podcasts](https://docs.google.com/document/d/1mFG8Ar2f2mEKJwFs4u21t8D3fRV_aR3cmadaz_FYiAo/edit?usp=sharing)). 
 * Chat on Reddit, Twitter, or in tech Slack or Discord groups.
