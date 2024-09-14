@@ -112,13 +112,13 @@ To craft a basic cover letter, you can read this tutorial [here](https://www.myp
 * Provide specific examples of your relevant skills and accomplishments that align directly with the job description.
 * Optional: You can address employment gaps and career transitions by explaining how these unique experiences have contributed to your qualifications and make you a stronger candidate for the position.
 
-## LinkedIn
+# Moving on to LinkedIn!
 
 Your LinkedIn profile is essentially an online version of your resume, but better! It's interactive, follows a standardized format, isn't limited to a couple of pages, and allows you to attach work samples. 
 
 [95% of employers use LinkedIn](https://workmonger.com/6-linkedin-strategies-that-help-recruiters-find-you/) as their go-to platform to source talent, which means that it's essential for job seekers to have a complete LinkedIn profile. Additionally, having a complete profile makes you 40 times more likely to receive job opportunities. 
 
-* Once you have a profile, you can use LinkedIn to do the following job-searching tasks: 
+Once you have a profile, you can use LinkedIn to do the following job-searching tasks: 
 * Find and apply to job listings 
 * Grow your professional network 
 * Find someone to conduct an informational interview with
@@ -126,24 +126,24 @@ Your LinkedIn profile is essentially an online version of your resume, but bette
 * Share your professional history and projects with employers 
 * Get recruited 
 
-#### LinkedIn profile components
+## LinkedIn Profile Sections
 Happily, because LinkedIn profiles are similar to resumes, you're able to copy and paste a lot of the information that's on your resume, which makes creating a profile easy. There are, however, some additional components and considerations, which you can review below.
 
-#### Custom URL
-When polishing your LinkedIn profile, the first thing to do is create a customized URL for your profile. Customized URLs look cleaner on your resume and make it easier for employers to find your profile.
+### Custom URL
+When polishing your LinkedIn profile, the first thing to do is create a customized URL for your profile. Customized URLs look **cleaner** on your resume and **make it easier for employers to find your profile.**
 
 Ideally, your customized URL should follow the naming convention "FirstName-LastName," or something similar. If that's unavailable, choose a variation of your name that's still recognizable, simple, and professional.
 
-#### Profile photo
-One of the first steps in completing your LinkedIn profile is to add a profile photo. When you have a LinkedIn profile photo, you can get up to [21 times more profile views](https://www.linkedin.com/help/linkedin/answer/a554351/how-do-i-create-a-good-linkedin-profile-?lang=en) than users without a photo.
+### Profile Photo
+One of the first steps in completing your LinkedIn profile is to add a profile photo. When you have a LinkedIn profile photo, you can get up to **[21 times more profile views](https://www.linkedin.com/help/linkedin/answer/a554351/how-do-i-create-a-good-linkedin-profile-?lang=en) than users without a photo.**
 
 You want your profile photo to showcase the best, most professional version of yourself. 
 
 The photo should reflect what you might look like when you go in for an interview and should be representative of what you look like currently. Here are some guidelines that your LinkedIn profile photo should adhere to:
-* Smile. Like everyone else, employers prefer working with people who are friendly and fun to be around. A smile is the best way to signal that you are.
-* Be professional. No sunglasses, hats, or potentially offensive logos.
-* Be in focus. Either use a neutral, nondescript background or a camera lens that blurs your background so that you're the main focus of the photo and nothing distracts from you. For the same reason, you should be the only person in the photo.
-* Opt for high quality. Your photo doesn't need to be taken by a professional photographer, but it should be high quality, have sharp (not fuzzy) focus, and be well-lit. (No selfies!)
+* **Smile**. Like everyone else, employers prefer working with people who are friendly and fun to be around. A smile is the best way to signal that you are.
+* **Be professional.** No sunglasses, hats, or potentially offensive logos.
+* **Be in focus.** Either use a neutral, nondescript background or a camera lens that blurs your background so that you're the main focus of the photo and nothing distracts from you. For the same reason, you should be the only person in the photo, and your head and shoulders should be taking up at least 60% of the frame.
+* **Opt for high quality.** Your photo doesn't need to be taken by a professional photographer, but it should be high quality, have sharp (not fuzzy) focus, and be well-lit. (No selfies!)
 
 ![Example headshots / profile pictures](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/528282f4872c7506350a5fe9e707d525f7d9d5c3/headshots.png?raw=true)
 
