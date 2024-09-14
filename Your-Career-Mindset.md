@@ -211,7 +211,7 @@ For each entry, include the following:
 * Your GPA, if you graduated less than 3 years ago AND it's a 3.5 or above. 
 * Any _relevant_ awards, honors, fellowships, or classes
 
-For example, your Code the Dream certificate may be added like this:
+For example, your Code the Dream certificate could look something like this on your resume:
 
 **Intro to Programming Certificate (JavaScript, HTML, CSS) | Code the Dream | May 2024 - September 2024**
 
