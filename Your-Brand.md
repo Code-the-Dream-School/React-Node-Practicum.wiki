@@ -87,8 +87,7 @@ For your Skills section, you can plug in the keywords that you may not have incl
 ## Summary
 
 Plugging in those keywords into your Summary is fairly simple as well. 
-[Resume Summary Formula](https://drive.google.com/file/d/1l-BgkXdiKNFRXYqPenZR7pYWsfP0M9uH/view?usp=sharing)
-
+![](https://drive.google.com/file/d/1l-BgkXdiKNFRXYqPenZR7pYWsfP0M9uH/view?usp=sharing)
 Example:
 
 "Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios."
