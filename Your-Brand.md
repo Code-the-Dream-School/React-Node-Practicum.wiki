@@ -16,8 +16,41 @@ _**Note**: remember that employers will also sometimes review your social media 
 
 Now that you have a rough draft of your resume, it's time to put on the finishing touches to polish it up!
 
-**Action Verbs: **For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. Try to avoid using the same verb more than once if possible. Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
+### Bullets
 
+Work on rewording your bullets so that they follow this general formula:
+![](https://resumeworded.com/assets/images/how-to-write-bullet-type-1.png)
+**Note**: Some resume writers say that _starting_ with the Metric or Result can be even better when you're able to word it that way! For example, "Achieved an 80% reduction in preparation time of standard client materials by creating a performance reporting template" or "Generated 70% more leads via email capture forms by overhauling Resume Worded's website in a redesign of its landing pages..."
+
+Let's break each section down in more detail:
+
+**Action Verbs: **For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. 
+* Try to avoid using the same verb more than once if possible. 
+* Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
+
+**Metric or Result:** As you may have noticed, several of these strong bullets include numbers. What can you quantify in terms of the work you did? Ask yourself these questions below about each bullet to see what numbers you can add:
+* Did you increase efficiency or productivity? Calculate the percentage! (e.g. Reduced webpage loading time by 25%...)
+* How many people did you support or serve? (e.g. Supported 100+ clients by troubleshooting...)
+* Did you work with or manage a certain number of team members or employees? (e.g. Collaborated with 3 other team members to...)
+* Did you implement new ideas or processes for the company or project? What was the impact? (e.g. Streamlined documentation process by 30% by initiating a new system that...)
+* Did you work with a budget or increase profitability? (e.g. Saved $X by...)
+* Were you promoted or did you win an award? (e.g. Promoted within 6 months to Manager-level due to strong performance and organizational impact...)
+
+**Skills:** Avoid just listing soft skills on your resume, and instead demonstrate and prove that you have that skill through your resume bullets. For example:
+![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
+![](https://resumeworded.com/blog/content/images/2022/09/collaborationteamwork--1-.png)
+
+**Length:** Remember the golden rule of how resumes should look - they must be easy to skim! Keep your bullets concise, and no longer than 2 lines at most. 
+
+### Customizing Your Application
+
+Now that your bullets are polished, let's discuss how to customize your resume for a specific job. While this can take additional time, customizing can sometimes be worth it if it's a job you want very much! 
+
+But strike a balance that works for you - **applying for a job with a half perfect resume is always better than not applying at all because you took too long customizing your application.**
+
+The easiest parts of your resume to customize are 
+1. Your Skills section, and
+2. Your Summary section.
 
 ## Applicant Tracking Systems (ATS)
 
