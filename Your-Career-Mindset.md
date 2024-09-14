@@ -266,7 +266,7 @@ Projects can be listed under experience or in a separate projects section depend
 * A URL for the project GitHub if possible
 * Start and end dates of the project (if currently working on it, put "[start date]-Present")
 * The tech languages you used, 
-* At least 2-5 bullets that describe what the project is, how you created it, and what the result was,
+* At least 2-5 bullets that describe what the project is, how you created it, and what the result was (see the above section for how to word bullets),
 * Optional: Your role if relevant (e.g. Solo Developer, Team Lead, Frontend Developer, Java Developer, etc.),
 
 See here for examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)
@@ -278,6 +278,19 @@ The STAR method is also a helpful way to list information, which is an abbreviat
 * Action: The steps you took to complete the task, including relevant technologies and methods
 * Result: The outcome of your actions (preferably with a quantifiable impact) 
 
+### Summary
+After your contact information, you should include a paragraph that briefly tells employers who you are and what skills you offer. Writing a summary is tricky, so we're leaving it for last!
 
+To create your summary, you should do the following steps:
+* Introduce yourself using the title of the job that you're applying to.
+* List your relevant qualifications and skills.
+* Highlight something interesting or transferable about your background.
+* Don't use personal pronouns (such as I, s/he/they, and my). 
 
+This focuses your resume and immediately communicates to employers that it's worthwhile for them to continue considering you. Here's an example below:
 
+![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/05/06/web-developer-resume-summary.png)
+
+## Conclusion
+
+You've made it! At this point, you should have a rough draft of your resume. Next week, we'll talk more about how to add final touches, create your LinkedIn, job searching strategies, and interviewing tips. Stay tuned for more!
