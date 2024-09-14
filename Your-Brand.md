@@ -300,8 +300,21 @@ There is an infinite number of behavioral questions that interviewers can ask, b
 * How your work has made a positive impact.
 * How you build relationships with or manage stakeholders.
 
-Before the interview, think of situations from your past that you can refer to for each category. Ideally, think about the ways that you can answer these questions with your practicum experience; consider your projects, group assignments, or interactions with your mentor and fellow students. This allows you to answer the interviewer's questions _and_ remind them of your relevant skills and experience. 
-This is particularly important if you don't have prior experience in the field or are struggling to think of transferable examples.
+Before the interview, think of situations from your past that you can refer to for each category. 
+
+Ideally, think about the ways that you can answer these questions with your practicum experience; consider your projects, group assignments, or interactions with your mentor and fellow students. This allows you to answer the interviewer's questions _and_ remind them of your relevant skills and experience. This is particularly important if you don't have prior experience in the field or are struggling to think of transferable examples.
+
+When you answer these behavioral type questions, follow these guidelines:
+* **Use a specific example:** Examples tell stories and are more unique, memorable, and evidence-based rather than a vague, general statement about how you typically approach a situation.
+* **Time yourself:** Answers should be at least 1 minute and shorter than 3 minutes. 
+* **Record yourself and watch the recording:** It might be painful and make you cringe, but I promise you'll notice things about yourself that will help you strengthen your interviewing skills. Are you saying "um" too often? Do you sound too quiet or unsure? Are you looking away from the camera all the time? Pay attention to these patterns and correct them the next time you record yourself answering the question.
+* **Follow the STAR method:** We've mentioned the STAR method below, but here are some examples:
+
+![](https://www.agilus.ca/hs-fs/hubfs/Behavioral%20questions%20(1).png?width=1414&name=Behavioral%20questions%20(1).png)
+
+![](https://joannaesl.com/wp-content/uploads/2022/05/image.png?w=1024)
+
+You may notice that these examples are very different in terms of length! However, they both fully cover all 4 aspects of the STAR method. Some people naturally tend to speak faster in interviews while others speak slower - either way is fine, but ensure that your answers are between 1-3 minutes long.
 
 ## During the Interview
 
@@ -387,7 +400,7 @@ Sincerely,
 ### Follow Up When You Don't Get A Response
 Sometimes employers get busy and forget to follow up with you. 
 
-**Don't take it personally. **
+**Don't take it personally.**
 
 Instead, be proactive and follow up with them. 
 
