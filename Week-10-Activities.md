@@ -45,7 +45,7 @@ For the best advice on how to answer the most common questions, visit [this page
   * 30 seconds: Results
 
 #### Tell me about a challenge that you overcame.
-* 2-3 minutes (Hint: Give examples of how you overcame this and grew professionally.)
+* 2-3 minutes _(Hint: Give examples of how you overcame this and grew professionally.)_
 * Use the STAR method
   * 30 seconds: Situation
   * 30 seconds: Task
@@ -53,7 +53,7 @@ For the best advice on how to answer the most common questions, visit [this page
   * 1 minute: Results and reflection on new, improved self
 
 #### Can you recount a conflict that you had with a colleague?
-* 2-3 minutes (Hint: Give examples of how you overcame this and grew professionally.)
+* 2-3 minutes _(Hint: Give examples of how you overcame this and grew professionally.)_
 * Use the STAR method
   * 30 seconds: Situation
   * 30 seconds: Task
@@ -67,7 +67,7 @@ For the best advice on how to answer the most common questions, visit [this page
   * 30 seconds: Vision for what you’ve done that applies to this role
 
 #### What’s your biggest weakness?
-* 2-3 minutes (Hint: Give examples of how you overcame this and grew professionally.)
+* 2-3 minutes _(Hint: Give examples of how you overcame this and grew professionally.)_
 * Use the STAR method
   * 30 seconds: Situation
   * 30 seconds: Task
@@ -75,6 +75,6 @@ For the best advice on how to answer the most common questions, visit [this page
   * 1 minute: Results and reflection on new, improved self
 
 #### Where do you see yourself in 5 years?
-* 1-1.5 minutes (Hint: It should be similar to where you’re interviewing, growing at the company.)
+* 1-1.5 minutes _(Hint: It should be similar to where you’re interviewing, growing at the company.)_
   * 30 seconds: Plus one or two important qualities
   * 30 seconds: Plus how this company embodies it
