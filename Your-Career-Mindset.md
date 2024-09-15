@@ -70,9 +70,10 @@ People like to talk about themselves! Don’t ask for a job or a referral (unles
 
 Once your friend or family member connects you with someone you want to do an informational interview with, you can send them an email, text, or message on LinkedIn like this:
 
-`Hi [Their Name], I'm working on pivoting into the tech field and am currently researching how to become a junior developer. [Name of the person you both know] shared that you're doing work about ___ at ___ Company, and I'm very interested in learning more. Would you be willing to have a brief conversation with me in the next couple of weeks? I'd love to ask you a few questions about your work and how you got to where you are now.
-If you're open to a 20-minute chat, here's a link into my calendar. I'd be very grateful for your insight: <Insert calender link>
-Thanks for your time, [Your Name]`
+> Hi [Their Name], I'm working on pivoting into the tech field and am currently researching how to become a junior developer. [Name of the person you both know] shared that you're doing work about ___ at ___ Company, and I'm very interested in learning more. Would you be willing to have a brief conversation with me in the next couple of weeks? I'd love to ask you a few questions about your work and how you got to where you are now.
+> If you're open to a 20-minute chat, here's a link into my calendar. I'd be very grateful for your insight: <Insert calender link>
+> Thanks for your time, 
+> [Your Name]
 
 Make sure you come prepared with questions and have done some research about the person and their organization! You can learn more about how to conduct a successful informational interview [here](https://www.linkedin.com/pulse/how-ask-make-most-informational-interview-jenny-foss/).
 
@@ -289,9 +290,9 @@ Here's how that all might look:
 > * Reduced API call response time by 20%, improving app performance and user experience.
 > * Styled the app using Tailwind CSS to deliver a responsive and visually appealing interface.
 
-See here for more examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)
+**See here for more examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)**
 
-The STAR method is also a helpful way to list information, which is an abbreviation for Situation, Task, Action, and Result. 
+The STAR method is also a helpful way to list information, which is an abbreviation for Situation, Task, Action, and Result.
 
 * Situation: A one-line description of the project 
 * Task: What you were charged with doing to complete the project 
