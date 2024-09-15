@@ -231,9 +231,11 @@ Interviews should be **two-sided!** In most interviews, you are asked if you hav
 
 Asking thoughtful questions is a good way for you to learn more about the company, and it's also a way for you to show your interest in the company and connect with your interviewers. 
 
-While the employers are deciding if you're a good fit for their company, you're also trying to decide if the company and employers are a good fit for your life. Writing them down ahead of time and bringing them to the interview makes you look prepared. 
+Remember that you're also trying to decide if the company and employers are a good fit for your life. Write your questions down ahead of time and bringing them to the interview makes you look prepared. 
 
 In general, it's good to ask a couple of questions about the job, a couple of questions about the team that you'd be working with, and a couple of questions about the company's work culture. 
+
+**Around 3-5 questions** is a good amount - don't be inconsiderate and take up too much of the interviewers time!
 
 #### Common Questions to Ask
 
@@ -270,9 +272,15 @@ For my favorite, most comprehensive guide to answering the most common interview
 This is often the logical first question that you're asked during an interview. It helps the interviewer get to know you and establishes what follow-up questions they should ask you during the rest of the interview.
 
 Your response should always include these components:
-* Your desired profession.
-* How your background connects you to your desired profession. Most employers want to know why you're changing careers, so it helps to briefly explain how your background led you to where you are today. This also allows you to highlight relevant experiences that the employer may have not realized.
-* How you're qualified for your desired profession. Highlight all of your relevant education and experience and transferrable skills. Make it clear that you have the skills that you need to do the job. Include any skills that you have that are on the job listing.
+* What's relevant about your **Present**: What are you currently doing now? (e.g. I currently work as a __, but I recently just completed a coding certificate about __ that taught me __.)
+* What's relevant in your **Past**: How does your background connects to your desired profession? Most employers want to know why you're changing careers, so it helps to briefly explain how your background led you to where you are today. Highlight all of your relevant education and experience and transferrable skills. Make it clear that you have the skills that are on the job listing.
+* What's relevant in the **Future**: Mention your desired profession and how you're qualified for it (e.g. Because of how much I enjoyed coding in my online classes and how quickly I picked up React, I became really interested in frontend development, which is what brought me to apply for this job!)
+
+#### The Job Interview Cheat Sheet
+
+Here is a quick and helpful visual for how to answer the most common questions:
+
+![](https://media.licdn.com/dms/image/v2/D4E22AQF2VVRyySo97Q/feedshare-shrink_800/feedshare-shrink_800/0/1715168797835?e=2147483647&v=beta&t=l9Zap-Zcr5vUeNyDpOk-nHWwQmMCskr0Z36S-6pMq-g)
 
 #### Tell me about your past projects.
 Employers often ask you questions about your past work or projects. This helps them gauge how transferable your experience is and assess your ability to communicate concepts and processes.
@@ -334,6 +342,12 @@ In addition to your verbal answers, interviews are also paying attention to your
 
 ### Keep Calm
 Interviewing can be stressful. It's important to know some techniques that can help you stay calm in a stressful environment. For example, you could try [striking a power pose](https://www.ted.com/talks/amy_cuddy_your_body_language_may_shape_who_you_are?language=en), listening to a fun playlist, or practicing [breathing exercises](https://www.healthline.com/health/box-breathing) before your interview. And, ultimately, remember that some interviews are meant to test your knowledge — so it's okay if you don't know the answer to every question.
+
+### Stay Positive and Avoid Negativity in Your Answers
+As a general rule, avoid criticizing past employers or colleagues and avoid criticizing yourself! Focus on the lessons learned from challenges with a positive tone. For example:
+
+> Bad: "My current work is really stressful, which is why I'm wanting to leave."
+> Good: "I've discovered my passion for coding, and I'm excited to find a job where I get to use those skills every day."
 
 ## After the Interview
 
