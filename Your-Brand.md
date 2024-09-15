@@ -1,4 +1,4 @@
-## Personal Branding
+# Personal Branding
 
 You can think about your own brand as "what other people say about you when you're not in the room." 
 
