@@ -1,6 +1,8 @@
 ## WEEK 10 ACTIVITIES
 
-**Complete these three activities and share your answers with your weekly team meeting.**
+Time to put all we've discussed to work!
+
+**Complete these three activities below and share your answers with your weekly team meeting.**
 
 ### Activity 1
 Networking is (and will continue to be) critical in this highly competitive job market. The “hidden” job market is a real thing and many companies only hire internal or through referrals. Just like all things, networking takes time, but you have to take those first steps to start.
@@ -37,7 +39,7 @@ For the best advice on how to answer the most common questions, visit [this page
 * Why I’m passionate about your company
 
 #### Tell me about one of your accomplishments.
-* 2-3 minutes (Hint: Give a concrete example that relates to the job.)
+* 2-3 minutes _(Hint: Give a concrete example that relates to the job.)_
 * Use the STAR method
   * 30 seconds: Situation
   * 30 seconds: Task
