@@ -265,14 +265,30 @@ List the project(s) you have contributed to! This includes your practicum projec
 
 Projects can be listed under experience or in a separate projects section depending on your actual previous job experience. However, no matter where the projects are listed it is important to include the below items when highlighting your relevant project work: 
 
-* The project's name
-* A URL for the project GitHub if possible
-* Start and end dates of the project (if currently working on it, put "[start date]-Present")
-* The tech languages you used, 
+* **The project's name** - use a clear, descriptive title (e.g. To-Do List Tracker, Recipe Management App, etc.)
+* **A URL for the project GitHub if possible**
+* **Start and end dates of the project** (if currently working on it, put "[start date]-Present")
+* **The tech languages you used** 
 * At least 2-5 bullets that describe what the project is, how you created it, and what the result was (see the above section for how to word bullets),
-* Optional: Your role if relevant (e.g. Solo Developer, Team Lead, Frontend Developer, Java Developer, etc.),
+* Optional: Your role if relevant (e.g. Solo Developer, Team Lead, Frontend Developer, Java Developer, etc.)
 
-See here for examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)
+Here's how that all might look:
+
+**To-Do List App | Practicum Group Project at Code the Dream | 07/2024 - 09/2024**
+* Developed a full-stack to-do list application with user-friendly navigation and task management features in a team of 4 peers.
+* Built with React for the front-end and Node.js for the back-end, ensuring a fast and scalable user experience.
+* Led the integration of the Airtable API to store, update, and retrieve tasks while ensuring data persistence.
+* Implemented sorting functionality, allowing users to organize tasks by last modified date, title, and completion status.
+* Deployed the app using Heroku and MongoDB Atlas, enabling public access and real-time database management.
+
+**Recipes Management App | Personal Solo Project | 09/2024 - Present**
+* Created a full-stack recipe management app with functionality to create, retrieve, update, and delete recipes, allowing users to curate personalized meal plans.
+* Integrated secure authentication using JWT tokens, providing users with a protected and personalized experience.
+* Designed API endpoints to manage recipes in MongoDB, including user-driven CRUD operations for efficient recipe management.
+* Reduced API call response time by 20%, improving app performance and user experience.
+* Styled the app using Tailwind CSS to deliver a responsive and visually appealing interface.
+
+See here for more examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)
 
 The STAR method is also a helpful way to list information, which is an abbreviation for Situation, Task, Action, and Result. 
 
