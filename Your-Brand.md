@@ -154,9 +154,7 @@ The next thing to consider is customizing your background photo. This is the lon
 
 If you do choose to customize your background photo, try to choose one that has the same color scheme as your portfolio or resume. You can also use your background photo to keep a consistent brand, or you can pick an image that reflects your location or the industry that you're transitioning into. Just keep it professional, high quality, and simple—you want it to enhance your LinkedIn profile, not be a distraction.
 
-You can either use your own image or something that you find online, like from the free photo-sharing site [Unsplash](https://unsplash.com/). Here are some examples below:
-
-![](https://img.fixthephoto.com/blog/images/gallery/news_preview_mob_image__preview_12607.jpg)
+You can either use your own image or something that you find online, like from the free photo-sharing site [Unsplash](https://unsplash.com/). 
 
 ### Headline
 Your headline are the words that you see right below your name on your profile page. LinkedIn automatically makes your headline the title of your current job. However, you can update it to reflect the job that you want, such as, "Frontend Developer," "FullStack Developer," or "UX Designer."
@@ -172,11 +170,11 @@ For example, it's helpful to say what motivates you, share a relevant personal a
 
 Finally, **write in first person**. Viewers know that you're filling out your own LinkedIn profile, so it's a lot more natural to use language that reflects that. Here's an example of an interesting LinkedIn About section:
 
-_I am a digital media entrepreneur, marketer, and full-stack web developer who lives at the intersection of technology, art, and content creation. I currently work in marketing for one of the world's largest technology companies and spend my time outside the office empowering women through my digital platform, mentoring, and service work._
+> _I am a digital media entrepreneur, marketer, and full-stack web developer who lives at the intersection of technology, art, and content creation. I currently work in marketing for one of the world's largest technology companies and spend my time outside the office empowering women through my digital platform, mentoring, and service work._
 
-_My specialties are digital marketing, growth hacking, SEO, content creation, blogging, web design, full-stack web development, HTML, CSS, JavaScript, JQuery, Bootstrap, AngularJS, ReactJS, Drupal, UX/UI Design, Adobe Creative Suite (Photoshop, Illustrator, InDesign), design principles, color theory, wireframing, and digital media._
+> _My specialties are digital marketing, growth hacking, SEO, content creation, blogging, web design, full-stack web development, HTML, CSS, JavaScript, JQuery, Bootstrap, AngularJS, ReactJS, Drupal, UX/UI Design, Adobe Creative Suite (Photoshop, Illustrator, InDesign), design principles, color theory, wireframing, and digital media._
 
-### Experience (Copy & Paste Time!)
+### Experience 
 Your LinkedIn Experience section should mirror the experience section on your resume. 
 
 While you need to manually write in your job title, company name, and location, and select your start and end dates, you can copy and paste the bulleted accomplishments on your resume for that job. 
@@ -191,7 +189,7 @@ Resist the temptation to overload your profile with unnecessary details or jobs 
 Like your Experience section, your LinkedIn Education section should match the education entries on your resume.
 
 ### Skills & Endorsements
-You can add up to 50 skills in this section, and we recommend that you aim for that. Recruiters often use this section to search for candidates, so the more relevant skills you can add, the more likely you'll come up in their search.
+You can add up to **50 skills** in this section, and we recommend that you aim for that. Recruiters often use this section to search for candidates, so the more relevant skills you can add, the more likely you'll come up in their search.
 
 After you have connected to all of your teammates in your group, you can **[endorse skills](https://www.linkedin.com/help/linkedin/answer/a565106)** for another person’s profile. 
 
@@ -200,10 +198,10 @@ Do that for all of your teammates, and remind them to do it for you too!
 ### Recommendations
 Since you're probably new to your chosen field, having someone vouch for you can be incredibly valuable.
 
-Your mentor is a good person to ask for a recommendation because they can verify that you've mastered the skills of your program before you graduate. A peer who you've collaborated with on a project, or someone who can speak to your professional skills, might also be good people to ask.
+Your **mentor** is a good person to ask for a recommendation because they can verify that you've mastered the skills of your program before you graduate. A **peer** who you've collaborated with on a project, or someone who can speak to your professional skills, may also be good people to ask.
 
 ### LinkedIn Connections
-Something to think about is how many people you're connected to on LinkedIn. The more connections that you have, the easier it is for you to get introductions to a company, and the easier it is for employers to find your profile. So be intentional.
+Something to think about is how many people you're connected to on LinkedIn. The more connections that you have, the easier it is for you to get introductions to a company, and the easier it is for employers to find your profile. So be intentional, and aim to have **at least 50 connections** right now.
 
 Search for and connect with past and current coworkers, past and current students from Code the Dream, your family, friends, and people you meet at networking events. LinkedIn also helps you find people to connect. Just click the "My Network" link in the top navigation. When the new page loads, you'll see a variety of people you may know.
 
@@ -238,6 +236,10 @@ While the employers are deciding if you're a good fit for their company, you're 
 In general, it's good to ask a couple of questions about the job, a couple of questions about the team that you'd be working with, and a couple of questions about the company's work culture. 
 
 #### Common Questions to Ask
+
+![](https://e0b9685dc8.nxcli.net/wp-content/uploads/2017/04/Right-interview-questions-to-ask-2-791x1024.png)
+
+And here are some more of our favorites! Pick questions based off of who your interviewer is. For example, if you know they're an HR recruiter, they're probably not going to know much about the role itself, so focus your questions more about the organization or workplace culture.
 * How would you describe a typical day?
 * What are some examples of projects that I would be involved with?
 * Is this an existing role, or is this a recently created position?
