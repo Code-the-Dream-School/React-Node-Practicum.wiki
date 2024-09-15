@@ -1,5 +1,7 @@
 ## WEEK 10 ACTIVITIES
 
+**Complete these three activities and share your answers with your weekly team meeting.**
+
 ### Activity 1
 Networking is (and will continue to be) critical in this highly competitive job market. The “hidden” job market is a real thing and many companies only hire internal or through referrals. Just like all things, networking takes time, but you have to take those first steps to start.
 
