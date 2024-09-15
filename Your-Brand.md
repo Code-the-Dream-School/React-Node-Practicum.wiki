@@ -266,13 +266,13 @@ Although it's impossible to know the specific questions that you're going to be 
 
 For example, you're going to be asked about your past work experience, your projects, and your salary expectations. Think about how you want to answer these questions before the interview so that you're ready to provide effective answers during the interview. 
 
-For my favorite, most comprehensive guide to answering the most common interview questions, read through [this advice here.](https://www.themuse.com/advice/interview-questions-and-answers).
+For my favorite, most comprehensive guide to answering the most common interview questions, read through [this advice here.](https://www.themuse.com/advice/interview-questions-and-answers)
 
 #### Tell me about yourself. / Walk me through your background. / Is there anything you'd like to share first?
 This is often the logical first question that you're asked during an interview. It helps the interviewer get to know you and establishes what follow-up questions they should ask you during the rest of the interview.
 
 Your response should always include these components:
-* What's relevant about your **Present**: What are you currently doing now? (e.g. I currently work as a __, but I recently just completed a coding certificate about __ that taught me __.)
+* What's relevant about your **Present**: What are you currently doing now? (e.g. I currently work as a [Current Job], but I recently just completed a coding certificate about...)
 * What's relevant in your **Past**: How does your background connects to your desired profession? Most employers want to know why you're changing careers, so it helps to briefly explain how your background led you to where you are today. Highlight all of your relevant education and experience and transferrable skills. Make it clear that you have the skills that are on the job listing.
 * What's relevant in the **Future**: Mention your desired profession and how you're qualified for it (e.g. Because of how much I enjoyed coding in my online classes and how quickly I picked up React, I became really interested in frontend development, which is what brought me to apply for this job!)
 
