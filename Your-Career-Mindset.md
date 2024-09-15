@@ -174,7 +174,7 @@ You may add a dash of color if you’d like to your resume (as demonstrated by t
 
 On a related note, do NOT add a picture of yourself (or any pictures at all). While some countries encourage this, profile pictures on resumes in the U.S. can often get your resume thrown out due to HR departments’ concern about bias and discrimination. Pictures can also mess with Applicant Tracking Systems (ATS) that recruiters often use.
 
-![](https://www.jobinterviewtools.com/wp-content/uploads/2024/02/good-bad-resume.png)
+![](https://resumeworded.com/assets/images/resume-guides/how-to-images/ats-template-simple.png?job-title=data-analyst)
 
 ### Order
 The majority of people read from top to bottom, and from left to right. Therefore, it's important to showcase your most attractive and most relevant information first. Here's an example of how to order your resume:
