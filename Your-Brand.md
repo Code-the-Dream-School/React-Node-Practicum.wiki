@@ -347,6 +347,7 @@ Interviewing can be stressful. It's important to know some techniques that can h
 As a general rule, avoid criticizing past employers or colleagues and avoid criticizing yourself! Focus on the lessons learned from challenges with a positive tone. For example:
 
 > Bad: "My current work is really stressful, which is why I'm wanting to leave."
+
 > Good: "I've discovered my passion for coding, and I'm excited to find a job where I get to use those skills every day."
 
 ## After the Interview
