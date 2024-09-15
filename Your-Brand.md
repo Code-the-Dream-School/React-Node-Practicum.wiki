@@ -1,4 +1,4 @@
-### Personal Branding
+## Personal Branding
 
 You can think about your own brand as "what other people say about you when you're not in the room." 
 
@@ -12,7 +12,7 @@ The more aware you are of how your professional brand tells your story and helps
 
 _**Note**: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
 
-### Strengthening Your Application
+## Strengthening Your Application
 
 Now that you have a rough draft of your resume, it's time to put on the finishing touches to polish it up!
 
@@ -43,7 +43,7 @@ Work on rewording your bullets so that they follow this general formula:
 
 ![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
 
-### Customizing Your Application
+## Customizing Your Application
 
 Now that your bullets are polished, let's discuss how to customize your resume for a specific job. While this can take additional time, customizing can sometimes be worth it if it's a job you want very much! 
 
@@ -63,7 +63,7 @@ Some people like to use tricks for this to make it easier or faster, such as:
 * **The Word Cloud Technique**, which you can learn more about here: [https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily](https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily)
 * **ChatGPT:** While you could use ChatGPT to write the entire resume, it's typically best if you use ChatGPT as a helpful tool rather than rely on it 100%. One of the best ways to use it without having it write your bullets for you in a robotic way is to copy and paste the job description into ChatGPT and ask it something along the lines of: "Based on this job description, please list the top 20 most relevant and important keywords that the perfect candidate would have for this job."
 
-## Skills
+### Skills
 
 Now that you have a list of keywords from the job description, the easiest parts of your resume to add these in are:
 1. Your Skills section, 
@@ -84,7 +84,7 @@ For your Skills section, you can plug in the keywords that you may not have incl
 
 **NOTE**: Same rule as before with bullets - **no list should be longer than 2 lines.** If it's longer than 2 lines, you need to make more categories for your skills to make it more readable.
 
-## Summary
+### Summary
 
 You can also plug keywords into your Summary as well.
 
