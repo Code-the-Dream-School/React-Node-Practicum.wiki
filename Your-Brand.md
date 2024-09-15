@@ -72,15 +72,17 @@ Now that you have a list of keywords from the job description, the easiest parts
 
 For your Skills section, you can plug in the keywords that you may not have included before. If it makes sense and would look more organized, you may also sort your skills into categorized lists. Here are some examples below:
 
-**By Category:**
-* **Languages:** JavaScript, HTML, CSS, Python, Node.js, Express.js
-* **Project Management Tools:** GitHub, Trello, Jira, Kanban
-* **Areas of Knowledge:** Backend Development, Design, Algorithms, Agile (Scrum), Unit Testing, Debugging
+> **By Category:**
+> * **Languages:** JavaScript, HTML, CSS, Python, Node.js, Express.js
+> * **Project Management Tools:** GitHub, Trello, Jira, Kanban
+> * **Areas of Knowledge:** Backend Development, Design, Algorithms, Agile (Scrum), Unit Testing, Debugging
 
-**By Proficiency Level**
-* **Expert in:** JavaScript, HTML, CSS, Git, GitHub
-* **Proficient in:** Python, Node.js, Express.js
-* **Familiar with:** Trello, Jira, Kanban
+> **By Proficiency Level**
+> * **Expert in:** JavaScript, HTML, CSS, Git, GitHub
+> * **Proficient in:** Python, Node.js, Express.js
+> * **Familiar with:** Trello, Jira, Kanban
+
+![](https://resumeworded.com/blog/content/images/2022/05/areasofexpertise-exec-skills-1.png)
 
 **NOTE**: Same rule as before with bullets - **no list should be longer than 2 lines.** If it's longer than 2 lines, you need to make more categories for your skills to make it more readable.
 
@@ -94,7 +96,7 @@ You can also plug keywords into your Summary as well.
 
 **Example:**
 
-_Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios._
+> Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios.
 
 To read more on resume summaries or see a visual example, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
