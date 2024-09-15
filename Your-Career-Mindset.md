@@ -324,6 +324,5 @@ This focuses your resume and immediately communicates to employers that it's wor
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/02/12/content-manager-resume-summary-examples.png)
 
-## Conclusion
 
-You've made it! At this point, you should have a rough draft of your resume. Next week, we'll talk more about how to add final touches to make your resume stand, why you should create your LinkedIn and how to start, and our most critical interviewing tips. Stay tuned for more!
+You've made it! At this point, you should have a rough draft of your resume. Next week, we'll talk more about how to add final touches to make your resume stand, why you should create your LinkedIn and how to start, and our most critical interviewing tips.
