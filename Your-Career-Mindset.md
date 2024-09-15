@@ -307,8 +307,8 @@ The STAR method is also a helpful way to list information, which is an abbreviat
 * Action: The steps you took to complete the task, including relevant technologies and methods
 * Result: The outcome of your actions (preferably with a quantifiable impact) 
 
-### Summary
-After your contact information, you should include a paragraph that briefly tells employers who you are and what skills you offer. Writing a summary is tricky, so we're leaving it for last!
+### Resume Summary
+After your contact information, you should include a paragraph that briefly tells employers who you are and what skills you offer. Writing a summary is tricky, so we suggest leaving it for last! We'll also be going over how to customize your resume summary next week, so feel free to leave it blank for now.
 
 To create your summary, you should do the following steps:
 * Describe yourself using the title of the job that you're applying to.
@@ -326,4 +326,4 @@ This focuses your resume and immediately communicates to employers that it's wor
 
 ## Conclusion
 
-You've made it! At this point, you should have a rough draft of your resume. Next week, we'll talk more about how to add final touches, create your LinkedIn, job searching strategies, and interviewing tips. Stay tuned for more!
+You've made it! At this point, you should have a rough draft of your resume. Next week, we'll talk more about how to add final touches to make your resume stand, why you should create your LinkedIn and how to start, and our most critical interviewing tips. Stay tuned for more!
