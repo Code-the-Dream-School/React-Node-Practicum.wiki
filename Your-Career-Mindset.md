@@ -133,11 +133,13 @@ At this early stage, focus on putting together a resume _draft_. Get all the inf
 
 There are so many wonderful templates out there nowadays, so unless you truly love designing resumes, there is no need for you to make one from scratch. Here are Code the Dream's recommended resumes:
 
-[Modern Resume Template (color)](https://docs.google.com/document/d/1NkhnRU1p1L9seN2RsVgUq-QayTyeU_SXda4dcOOhSAs/copy) – suitable for most tech roles
+[Modern Resume Template (blue)](https://docs.google.com/document/d/1NkhnRU1p1L9seN2RsVgUq-QayTyeU_SXda4dcOOhSAs/copy) 
 
-[Traditional Resume Template (black and white)](https://docs.google.com/document/d/1UZY_mNGLV0eUWIcN3dXLKjOp7YyzbJYMRL72FapdT6A/copy) – suitable for most tech roles
+[Classic Resume Template (red)](https://docs.google.com/document/d/11awN5llUp0ChsCWdxj-tNtlQQtmFjDHqhf0P0Cv-afs/copy) 
 
-[Classic Resume Template (color)](https://docs.google.com/document/d/11awN5llUp0ChsCWdxj-tNtlQQtmFjDHqhf0P0Cv-afs/copy) – suitable for recent high school or college graduates
+[Clean Resume Template (green)] (https://docs.google.com/document/d/1Vw9yOOkGcNeKR2wNkJLDBmfw7GUoinIJMBCbH1GU8fQ/copy)
+
+[Traditional Resume Template (black)](https://docs.google.com/document/d/1UZY_mNGLV0eUWIcN3dXLKjOp7YyzbJYMRL72FapdT6A/copy)
 
 You may also choose a Google Doc template with the following steps:
 
