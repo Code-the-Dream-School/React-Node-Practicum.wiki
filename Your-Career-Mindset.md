@@ -133,7 +133,7 @@ At this early stage, focus on putting together a resume _draft_. Get all the inf
 
 There are so many wonderful templates out there nowadays, so unless you truly love designing resumes, there is no need for you to make one from scratch. Here are Code the Dream's recommended resumes:
 
-[Modern Resume Template (color)](https://docs.google.com/document/d/1JzARKIqaon9lFqgaVVevA7M2Zj_KnTV40d0ajhbjUa0/copy) – suitable for most tech roles
+[Modern Resume Template (color)](https://docs.google.com/document/d/1NkhnRU1p1L9seN2RsVgUq-QayTyeU_SXda4dcOOhSAs/copy) – suitable for most tech roles
 
 [Traditional Resume Template (black and white)](https://docs.google.com/document/d/1KtlFHsRF3EgHDL2ssANuqTEZF5Yreuq6HuNYDOqxZqI/copy) – suitable for most tech roles
 
