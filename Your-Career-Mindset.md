@@ -155,7 +155,7 @@ An _Applicant Tracking System_, or ATS, is a software application that electroni
 
 Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
 
-As you select your resume template, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. This includes clearly labeled sections, easy-to-read fonts, and no columns or tables. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications, but we will discuss this in detail next week.
+As you select your resume template, you want to ensure you are using a format that is ATS-friendly and allows the system to easily and correctly scan your document. This includes clearly labeled sections, easy-to-read fonts, and **no columns or tables**. Additionally, you want to have the appropriate keywords, skills, and phrases within your resume to align you with the job qualifications, but we will discuss this in detail next week.
 
 ## Style Guidelines
 
