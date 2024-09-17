@@ -135,7 +135,7 @@ There are so many wonderful templates out there nowadays, so unless you truly lo
 
 [Modern Resume Template (color)](https://docs.google.com/document/d/1NkhnRU1p1L9seN2RsVgUq-QayTyeU_SXda4dcOOhSAs/copy) – suitable for most tech roles
 
-[Traditional Resume Template (black and white)](https://docs.google.com/document/d/1KtlFHsRF3EgHDL2ssANuqTEZF5Yreuq6HuNYDOqxZqI/copy) – suitable for most tech roles
+[Traditional Resume Template (black and white)](https://docs.google.com/document/d/1UZY_mNGLV0eUWIcN3dXLKjOp7YyzbJYMRL72FapdT6A/copy) – suitable for most tech roles
 
 [Classic Resume Template (black and white)](https://docs.google.com/document/d/1ViMOr_eoevOwvN0XLgUT8otWs27cnYgM7WLRgiVQUDs/copy) – suitable for more traditional fields or workplaces (e.g. law, government, oil and gas, etc.)
 
