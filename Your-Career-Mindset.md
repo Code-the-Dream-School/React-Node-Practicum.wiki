@@ -137,7 +137,7 @@ There are so many wonderful templates out there nowadays, so unless you truly lo
 
 [Classic Resume Template (red)](https://docs.google.com/document/d/11awN5llUp0ChsCWdxj-tNtlQQtmFjDHqhf0P0Cv-afs/copy) 
 
-[Clean Resume Template (green)] (https://docs.google.com/document/d/1Vw9yOOkGcNeKR2wNkJLDBmfw7GUoinIJMBCbH1GU8fQ/copy)
+[Clean Resume Template (green)](https://docs.google.com/document/d/1Vw9yOOkGcNeKR2wNkJLDBmfw7GUoinIJMBCbH1GU8fQ/copy)
 
 [Traditional Resume Template (black)](https://docs.google.com/document/d/1UZY_mNGLV0eUWIcN3dXLKjOp7YyzbJYMRL72FapdT6A/copy)
 
