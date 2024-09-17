@@ -137,7 +137,7 @@ There are so many wonderful templates out there nowadays, so unless you truly lo
 
 [Traditional Resume Template (black and white)](https://docs.google.com/document/d/1UZY_mNGLV0eUWIcN3dXLKjOp7YyzbJYMRL72FapdT6A/copy) – suitable for most tech roles
 
-[Entry-Level Resume Template (color)](https://docs.google.com/document/d/11awN5llUp0ChsCWdxj-tNtlQQtmFjDHqhf0P0Cv-afs/copy) – suitable for recent high school or college graduates
+[Classic Resume Template (color)](https://docs.google.com/document/d/11awN5llUp0ChsCWdxj-tNtlQQtmFjDHqhf0P0Cv-afs/copy) – suitable for recent high school or college graduates
 
 You may also choose a Google Doc template with the following steps:
 
