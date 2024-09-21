@@ -234,7 +234,16 @@ For each entry, include the following:
 
 For example, your Code the Dream certificate could look something like this on your resume:
 
-**Intro to Programming Certificate (JavaScript, HTML, CSS) | Code the Dream | May 2024 - September 2024**
+> **Web Development Certificates | Code the Dream | 05/2022 - 09/2024**
+> * Intro to Programming Certificate (JavaScript, HTML, CSS)
+> * Backend Development Certificate (Node.js, SQL)
+> * Frontend Development Certificate (React)
+> * Advanced Practicum Certificate (MERN, JavaScript, HTML, CSS)
+
+
+Or if you’d like to conserve space:
+
+> **Software Development** (JavaScript, Ruby on Rails) | Code the Dream | 2022 - 2024
 
 ### Experience
 The purpose of your experience section is twofold. You want to show employers two things:
