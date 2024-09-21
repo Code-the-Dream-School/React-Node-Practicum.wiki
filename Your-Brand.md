@@ -104,9 +104,9 @@ To read more on resume summaries or see a visual example, visit [https://novores
 
 Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
 
+To craft a basic cover letter, see the example here: 
 
-
-To craft a basic cover letter, see the example [here.](https://www.zippia.com/wp-content/uploads/2021/10/how-to-write-a-cover-letter.png)
+![](https://www.zippia.com/wp-content/uploads/2021/10/how-to-write-a-cover-letter.png)
 
 **Some quick tips:**
 * Always keep it to only one page.
@@ -115,7 +115,8 @@ To craft a basic cover letter, see the example [here.](https://www.zippia.com/wp
 * Emphasize your top accomplishments and experiences relevant to the role. 
 * Provide specific examples of your relevant skills and accomplishments that align directly with the job description.
 * Optional: You can address employment gaps and career transitions by explaining how these unique experiences have contributed to your qualifications and make you a stronger candidate for the position.
-* Optional: In terms of formatting, you also have the option of listing your key relevant accomplishments and/or skills in a bullet format instead of as its own paragraph. [See here for an example.](https://resumegenius.com/wp-content/uploads/cover-letter-bullet-points-1.png)
+* Optional: In terms of formatting, you also have the option of listing your key relevant accomplishments and/or skills in a bullet format instead of as its own paragraph. See here for an example:
+![](https://resumegenius.com/wp-content/uploads/cover-letter-bullet-points-1.png)
 
 For more information on cover letters, please visit [here](https://www.myperfectresume.com/career-center/cover-letters/how-to/write).
 
