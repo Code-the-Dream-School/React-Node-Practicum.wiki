@@ -435,3 +435,14 @@ Allow yourself two check-ins for every step of the interview process. And leave 
 It's generally best practice to follow up via email with your recruiting contact or the last person you interviewed with. 
 
 Keep your follow-up short and professional. Don't make assumptions and don't indicate any anger or frustration; there's probably a good reason why they haven't gotten back to you that's entirely out of anyone's control.
+
+## Mock Interview Resources
+
+* [PracticeInterview.online](https://practiceinterview.online/): FREE interview prep tool (one-way interviews)
+* [Peerfect](https://peerfect.net/): FREE interview prep tool (two-way interviews)
+* [Pramp by Exponent](https://www.pramp.com/): paired tech interviews (free trial, two-way interviews)
+* [HackerRank](https://www.hackerrank.com/): Online Coding Challenges (free version)
+* [LeetCode](https://leetcode.com/): Coding Challenges (free version)
+* [Final Round AI](https://www.finalroundai.com/?utm_source=google_ads&utm_campaign=web_visit_1&gad_source=1&gclid=Cj0KCQjw3bm3BhDJARIsAKnHoVUKNdserJ-tBJqII1ZH2veN_cx7y8rX87Gos_hK_obXw51fvtyuaksaAolXEALw_wcB): fake AI interviewer to practice interviewing with (free trial)
+* [Interview Warmup by Google](https://grow.google/certificates/interview-warmup/): FREE AI that analyzes your interview answers
+* [ChatGPT](https://openai.com/chatgpt/): ask ChatGPT what questions they think the interviewer will ask based on the job description and provide example answers that a strong candidate would have
