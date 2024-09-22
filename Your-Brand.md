@@ -282,6 +282,8 @@ Your response should always include these components:
 * What's relevant in your **Past**: How does your background connects to your desired profession? Most employers want to know why you're changing careers, so it helps to briefly explain how your background led you to where you are today. Highlight all of your relevant education and experience and transferrable skills. Make it clear that you have the skills that are on the job listing.
 * What's relevant in the **Future**: Mention your desired profession and how you're qualified for it (e.g. Because of how much I enjoyed coding in my online classes and how quickly I picked up React, I became really interested in frontend development, which is what brought me to apply for this job!)
 
+![](https://images.ctfassets.net/pdf29us7flmy/c45fa8cd-87be-56c5-ae6f-57c04eea58b7/3ad01e71a4d8207d12eaa32c04884905/22_V4-B-01.jpg)
+
 #### The Job Interview Cheat Sheet
 
 Here is a quick and helpful visual for how to answer the most common questions:
@@ -335,6 +337,18 @@ When you answer these behavioral type questions, follow these guidelines:
 ![](https://joannaesl.com/wp-content/uploads/2022/05/image.png?w=1024)
 
 You may notice that these examples are very different in terms of length! However, they both fully cover all 4 aspects of the STAR method. Some people naturally tend to speak faster in interviews while others speak slower - either way is fine, but ensure that your answers are between 1-3 minutes long.
+
+#### What are your salary expectations?
+
+You do NOT want to be the person to share a number first. If they ask this question early in the hiring process, here are some strategies:
+
+**Flip it! **Ask them what the salary range is for the role instead. _"I was actually hoping to learn more about the role and responsibilities before I decided on a salary. However, since you brought it up, I would love to know what is the salary range for this position?"_ (unless their answer is drastically lower than what you would ever work for, do NOT proceed with salary negotiations this early and just say _"thank you, that sounds great"_ -- they don't know enough about you to want you yet, so you're at a disadvantage!)
+
+**Avoid it!** If they refuse to share and press you for an answer, you can politely sidestep the question. "Right now, finding the right position for me is more important than salary. I'd love to learn more about the job, the company, and the entire benefits package before we talk about numbers."
+
+**Estimate it!** If the salary range was shared in the job posting or you've found an estimate on Glassdoor already, you can always share that. "I saw in the job posting that the salary range for this role was $___ to $___. Is that still correct?"
+
+![](https://www.thebalancemoney.com/thmb/QUoDnVaHywok4CNMT7NnfV8sk88=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/interview-questions-about-your-salary-expectations-2061235-edit-05e093aeb8934853ac645f38714bd831.jpg)
 
 ## During the Interview
 
