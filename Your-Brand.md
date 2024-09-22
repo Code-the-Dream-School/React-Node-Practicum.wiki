@@ -342,7 +342,7 @@ You may notice that these examples are very different in terms of length! Howeve
 
 You do NOT want to be the person to share a number first. If they ask this question early in the hiring process, here are some strategies:
 
-**Flip it! **Ask them what the salary range is for the role instead. _"I was actually hoping to learn more about the role and responsibilities before I decided on a salary. However, since you brought it up, I would love to know what is the salary range for this position?"_ (unless their answer is drastically lower than what you would ever work for, do NOT proceed with salary negotiations this early and just say _"thank you, that sounds great"_ -- they don't know enough about you to want you yet, so you're at a disadvantage!)
+**Flip it!** Ask them what the salary range is for the role instead. _"I was actually hoping to learn more about the role and responsibilities before I decided on a salary. However, since you brought it up, I would love to know what is the salary range for this position?"_ (unless their answer is drastically lower than what you would ever work for, do NOT proceed with salary negotiations this early and just say _"thank you, that sounds great"_ -- they don't know enough about you to want you yet, so you're at a disadvantage!)
 
 **Avoid it!** If they refuse to share and press you for an answer, you can politely sidestep the question. "Right now, finding the right position for me is more important than salary. I'd love to learn more about the job, the company, and the entire benefits package before we talk about numbers."
 
