@@ -96,6 +96,8 @@ You can also plug keywords into your Summary as well.
 
 **Example:**
 
+![](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/images/Resume%20Summary%20Formula.PNG?raw=true)
+
 > Dynamic Web Developer with 3 years of experience in designing and developing user-friendly websites. Proficient in HTML, CSS, JavaScript, and React. Developed an e-commerce site that increased client sales by 30%. Looking to contribute innovative and efficient web solutions at CreativeWeb Studios.
 
 To read more on resume summaries or see a visual example, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
