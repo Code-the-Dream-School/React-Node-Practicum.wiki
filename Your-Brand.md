@@ -98,7 +98,7 @@ You can also plug keywords into your Summary as well.
 
 ![](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/images/Resume%20Summary%20Formula.PNG?raw=true)
 
-To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
+Keep your summary around 3-6 lines long, and make it as relevant and specific to the job as you can. To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 ### Cover Letter
 
