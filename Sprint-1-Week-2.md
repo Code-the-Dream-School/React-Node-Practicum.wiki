@@ -25,7 +25,6 @@
 **If needed**, review the guide on [Configuring Your Machine for Node Development](https://learn.codethedream.org/getting-started-with-node-development/)
 
 ### Additional Resources
-#### Full-stack related resource so students understand concepts of how Node + React work together, what each “end” is doing (link coming soon)
  - Article: [Documenting Your Projects on GitHub](https://guides.github.com/features/wikis/) (GitHub Guides)
  - Video: [Copying a GitHub Repository to Your Local Computer](https://www.youtube.com/watch?v=O72FWNeO-xY&list=PL5-da3qGB5IBLMp7LtN8Nc3Efd4hJq0kD&index=7&ab_channel=DataSchool) (The Data School)
    - Use these two Data School videos to fork a Node project and clone it to your desired environment (your local computer or a cloud instance) so that you can work on the code.
