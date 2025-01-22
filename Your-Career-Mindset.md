@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=nJKSY1I-7Dw
+
 # Step 1: Understanding Yourself
 
 Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
