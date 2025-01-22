@@ -1,4 +1,5 @@
-[https://www.youtube.com/watch?v=nJKSY1I-7Dw ](https://www.youtube.com/watch?v=nJKSY1I-7Dw )
+Recorded Video for Career Mindset: https://www.youtube.com/watch?v=nJKSY1I-7Dw 
+* This 25 min video provides a brief summary of this week's content. For more examples and detailed explanations, please read the written content below.
 
 # Step 1: Understanding Yourself
 
