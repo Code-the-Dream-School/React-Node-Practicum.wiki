@@ -1,4 +1,4 @@
-https://www.youtube.com/watch?v=nJKSY1I-7Dw
+[https://www.youtube.com/watch?v=nJKSY1I-7Dw ](https://www.youtube.com/watch?v=nJKSY1I-7Dw )
 
 # Step 1: Understanding Yourself
 
