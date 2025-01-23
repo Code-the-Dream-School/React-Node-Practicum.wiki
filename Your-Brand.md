@@ -66,6 +66,7 @@ Keywords are words or phrases that describe what the employer is looking for in 
 Yes, this will mean that you will have a lot of keywords to choose from - narrow down your list to just the keywords you know you have experience in or knowledge of.
 
 Some people like to use tricks for this to make it easier or faster, such as:
+* **Job Scan** is an online tool that helps you optimize your resume for any job by highlighting the key experience and skills recruiters need to see: [Job Scan](https://www.jobscan.co/)
 * **The Word Cloud Technique**, which you can learn more about here: [https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily](https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily)
 * **ChatGPT:** While you could use ChatGPT to write the entire resume, it's typically best if you use ChatGPT as a helpful tool rather than rely on it 100%. One of the best ways to use it without having it write your bullets for you in a robotic way is to copy and paste the job description into ChatGPT and ask it something along the lines of: "Based on this job description, please list the top 20 most relevant and important keywords that the perfect candidate would have for this job."
 
