@@ -1,9 +1,3 @@
-# Recorded Video for Career Mindset: 
-
-https://www.youtube.com/watch?v=nJKSY1I-7Dw 
-
-This 25 min video provides a brief summary of this week's content. For more examples and detailed explanations, please read the written content below.
-
 # Step 1: Understanding Yourself
 
 Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
